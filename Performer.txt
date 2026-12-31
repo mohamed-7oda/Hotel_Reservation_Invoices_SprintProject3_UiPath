@@ -1,0 +1,2842 @@
+12/30/2026 16:26:10 => [Trace] Execution started for project: Project3_Performer
+12/30/2026 16:26:13 => [Information] Project3_Performer execution started
+{
+  "message": "Project3_Performer execution started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:26:13",
+  "fileName": "Main",
+  "initiatedBy": "Studio",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:26:13 => [Information] The primary screen resolution is: 1920 x 1080
+{
+  "message": "The primary screen resolution is: 1920 x 1080",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:13",
+  "fileName": "Main",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:26:13 => [Trace] Initializing settings...
+{
+  "message": "Initializing settings...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "16:26:13",
+  "fileName": "InitAllSettings",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:26:13 => [Trace] Killing processes...
+{
+  "message": "Killing processes...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "16:26:13",
+  "fileName": "KillAllProcesses",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:26:14 => [Trace] Opening applications...
+{
+  "message": "Opening applications...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "16:26:14",
+  "fileName": "InitAllApplications",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:26:14 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:26:14",
+  "fileName": "InitAllApplications",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "activityType": "Use Browser",
+  "targetUrl": "https://wise.com/us/invoice-generator/"
+}
+12/30/2026 16:26:15 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:26:15",
+  "fileName": "InitAllApplications",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/index.en-gb.html"
+}
+12/30/2026 16:26:18 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:18",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:26:18 => [Information] Transaction Started
+{
+  "message": "Transaction Started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:26:18",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Started",
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "646337e1-6fc5-46b9-8043-d4a70de25694",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-1586179125d44533a2e39e78db97c93d",
+  "queueName": "TestQueue1"
+}
+12/30/2026 16:26:18 => [Information] Processing Transaction Number: 1
+{
+  "message": "Processing Transaction Number: 1",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:18",
+  "fileName": "Main",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-1586179125d44533a2e39e78db97c93d"
+}
+12/30/2026 16:26:18 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:18",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-1586179125d44533a2e39e78db97c93d"
+}
+12/30/2026 16:26:18 => [Information] Request 4 | Started | Destination: fhjkshsjhfahsjh
+{
+  "message": "Request 4 | Started | Destination: fhjkshsjhfahsjh",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:18",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-1586179125d44533a2e39e78db97c93d"
+}
+12/30/2026 16:26:18 => [Information] Request 4 | Searching | Travellers: 9 | Rooms: 3
+{
+  "message": "Request 4 | Searching | Travellers: 9 | Rooms: 3",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:18",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-1586179125d44533a2e39e78db97c93d"
+}
+12/30/2026 16:26:18 => [Information] Request 4 | Queue check-in: 2027-02-14 | Queue check-out: 2027-03-08
+{
+  "message": "Request 4 | Queue check-in: 2027-02-14 | Queue check-out: 2027-03-08",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:18",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-1586179125d44533a2e39e78db97c93d"
+}
+12/30/2026 16:26:19 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html?selected_currency=EGP
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html?selected_currency=EGP",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:26:19",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-1586179125d44533a2e39e78db97c93d",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/index.en-gb.html?selected_currency=EGP"
+}
+12/30/2026 16:26:33 => [Error] Reject Unmatched Destination: No matching Booking.com destination found for: fhjkshsjhfahsjh
+in Workflows\Booking\SearchHotels.xaml
+    at Throw "Reject Unmatched Destination"
+    at Sequence "Target does not appear"
+    at NCheckState "Find Matching Destination Suggestion"
+    at Sequence "Do"
+    at NApplicationCard "Attach to Booking.com"
+    at Sequence "SearchHotels"
+    at SearchHotels "SearchHotels"
+
+--- .NET stack trace ---
+UiPath.Core.BusinessRuleException
+   at System.Activities.Statements.Throw.Execute(CodeActivityContext context)
+   at System.Activities.CodeActivity.InternalExecute(ActivityInstance instance, ActivityExecutor executor, BookmarkManager bookmarkManager)
+   at System.Activities.Runtime.ActivityExecutor.ExecuteActivityWorkItem.ExecuteBody(ActivityExecutor executor, BookmarkManager bookmarkManager, Location resultLocation)
+--- End of stack trace from previous location ---
+   at UiPath.UIAutomationNext.Activities.NCheckState.OnFault(NativeActivityFaultContext faultContext, Exception propagatedException, ActivityInstance propagatedFrom)
+   at System.Activities.Runtime.FaultCallbackWrapper.FaultWorkItem.Execute(ActivityExecutor executor, BookmarkManager bookmarkManager)
+--- End of stack trace from previous location ---
+   at UiPath.UIAutomationNext.Activities.NApplicationCard.OnFault(NativeActivityFaultContext faultContext, Exception propagatedException, ActivityInstance propagatedFrom)
+   at System.Activities.Runtime.FaultCallbackWrapper.FaultWorkItem.Execute(ActivityExecutor executor, BookmarkManager bookmarkManager)
+{
+  "message": "Reject Unmatched Destination: No matching Booking.com destination found for: fhjkshsjhfahsjh\r\nin Workflows\\Booking\\SearchHotels.xaml\r\n    at Throw \"Reject Unmatched Destination\"\r\n    at Sequence \"Target does not appear\"\r\n    at NCheckState \"Find Matching Destination Suggestion\"\r\n    at Sequence \"Do\"\r\n    at NApplicationCard \"Attach to Booking.com\"\r\n    at Sequence \"SearchHotels\"\r\n    at SearchHotels \"SearchHotels\"\r\n\r\n--- .NET stack trace ---\r\nUiPath.Core.BusinessRuleException\r\n   at System.Activities.Statements.Throw.Execute(CodeActivityContext context)\r\n   at System.Activities.CodeActivity.InternalExecute(ActivityInstance instance, ActivityExecutor executor, BookmarkManager bookmarkManager)\r\n   at System.Activities.Runtime.ActivityExecutor.ExecuteActivityWorkItem.ExecuteBody(ActivityExecutor executor, BookmarkManager bookmarkManager, Location resultLocation)\r\n--- End of stack trace from previous location ---\r\n   at UiPath.UIAutomationNext.Activities.NCheckState.OnFault(NativeActivityFaultContext faultContext, Exception propagatedException, ActivityInstance propagatedFrom)\r\n   at System.Activities.Runtime.FaultCallbackWrapper.FaultWorkItem.Execute(ActivityExecutor executor, BookmarkManager bookmarkManager)\r\n--- End of stack trace from previous location ---\r\n   at UiPath.UIAutomationNext.Activities.NApplicationCard.OnFault(NativeActivityFaultContext faultContext, Exception propagatedException, ActivityInstance propagatedFrom)\r\n   at System.Activities.Runtime.FaultCallbackWrapper.FaultWorkItem.Execute(ActivityExecutor executor, BookmarkManager bookmarkManager)",
+  "level": "Error",
+  "logType": "Default",
+  "timeStamp": "16:26:33",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-1586179125d44533a2e39e78db97c93d"
+}
+12/30/2026 16:26:33 => [Error] Search Hotels: No matching Booking.com destination found for: fhjkshsjhfahsjh
+in Framework\Process.xaml
+    at InvokeWorkflowFile "Search Hotels"
+    at Sequence "Process"
+    at Process "Process"
+
+--- .NET stack trace ---
+UiPath.Core.BusinessRuleException
+   at System.Activities.Statements.Throw.Execute(CodeActivityContext context)
+   at System.Activities.CodeActivity.InternalExecute(ActivityInstance instance, ActivityExecutor executor, BookmarkManager bookmarkManager)
+   at System.Activities.Runtime.ActivityExecutor.ExecuteActivityWorkItem.ExecuteBody(ActivityExecutor executor, BookmarkManager bookmarkManager, Location resultLocation)
+--- End of stack trace from previous location ---
+   at UiPath.UIAutomationNext.Activities.NCheckState.OnFault(NativeActivityFaultContext faultContext, Exception propagatedException, ActivityInstance propagatedFrom)
+   at System.Activities.Runtime.FaultCallbackWrapper.FaultWorkItem.Execute(ActivityExecutor executor, BookmarkManager bookmarkManager)
+--- End of stack trace from previous location ---
+   at UiPath.UIAutomationNext.Activities.NApplicationCard.OnFault(NativeActivityFaultContext faultContext, Exception propagatedException, ActivityInstance propagatedFrom)
+   at System.Activities.Runtime.FaultCallbackWrapper.FaultWorkItem.Execute(ActivityExecutor executor, BookmarkManager bookmarkManager)
+--- End of stack trace from previous location ---
+   at UiPath.Executor.Core.Runners.BaseRunner.EndExecute(IAsyncResult result) in D:\a\1\s\Robot\UiPath.Executor.Core\Runners\BaseRunner.cs:line 56
+   at UiPath.Executor.Core.Runners.WorkflowInProcessRunner.EndExecute(IAsyncResult result) in D:\a\1\s\Robot\UiPath.Executor.Core\Runners\WorkflowInProcessRunner.cs:line 127
+   at UiPath.Core.Activities.ExecutorInvokeActivity.EndExecute(NativeActivityContext context, IAsyncResult result)
+   at UiPath.Core.Activities.AsyncNativeActivity.BookmarkResumptionCallback(NativeActivityContext context, Bookmark bookmark, Object value)
+   at System.Activities.Runtime.BookmarkWorkItem.Execute(ActivityExecutor executor, BookmarkManager bookmarkManager)
+{
+  "message": "Search Hotels: No matching Booking.com destination found for: fhjkshsjhfahsjh\r\nin Framework\\Process.xaml\r\n    at InvokeWorkflowFile \"Search Hotels\"\r\n    at Sequence \"Process\"\r\n    at Process \"Process\"\r\n\r\n--- .NET stack trace ---\r\nUiPath.Core.BusinessRuleException\r\n   at System.Activities.Statements.Throw.Execute(CodeActivityContext context)\r\n   at System.Activities.CodeActivity.InternalExecute(ActivityInstance instance, ActivityExecutor executor, BookmarkManager bookmarkManager)\r\n   at System.Activities.Runtime.ActivityExecutor.ExecuteActivityWorkItem.ExecuteBody(ActivityExecutor executor, BookmarkManager bookmarkManager, Location resultLocation)\r\n--- End of stack trace from previous location ---\r\n   at UiPath.UIAutomationNext.Activities.NCheckState.OnFault(NativeActivityFaultContext faultContext, Exception propagatedException, ActivityInstance propagatedFrom)\r\n   at System.Activities.Runtime.FaultCallbackWrapper.FaultWorkItem.Execute(ActivityExecutor executor, BookmarkManager bookmarkManager)\r\n--- End of stack trace from previous location ---\r\n   at UiPath.UIAutomationNext.Activities.NApplicationCard.OnFault(NativeActivityFaultContext faultContext, Exception propagatedException, ActivityInstance propagatedFrom)\r\n   at System.Activities.Runtime.FaultCallbackWrapper.FaultWorkItem.Execute(ActivityExecutor executor, BookmarkManager bookmarkManager)\r\n--- End of stack trace from previous location ---\r\n   at UiPath.Executor.Core.Runners.BaseRunner.EndExecute(IAsyncResult result) in D:\\a\\1\\s\\Robot\\UiPath.Executor.Core\\Runners\\BaseRunner.cs:line 56\r\n   at UiPath.Executor.Core.Runners.WorkflowInProcessRunner.EndExecute(IAsyncResult result) in D:\\a\\1\\s\\Robot\\UiPath.Executor.Core\\Runners\\WorkflowInProcessRunner.cs:line 127\r\n   at UiPath.Core.Activities.ExecutorInvokeActivity.EndExecute(NativeActivityContext context, IAsyncResult result)\r\n   at UiPath.Core.Activities.AsyncNativeActivity.BookmarkResumptionCallback(NativeActivityContext context, Bookmark bookmark, Object value)\r\n   at System.Activities.Runtime.BookmarkWorkItem.Execute(ActivityExecutor executor, BookmarkManager bookmarkManager)",
+  "level": "Error",
+  "logType": "Default",
+  "timeStamp": "16:26:33",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-1586179125d44533a2e39e78db97c93d"
+}
+12/30/2026 16:26:35 => [Information] Transaction Ended
+{
+  "message": "Transaction Ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:26:35",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Ended",
+  "transactionExecutionTime": 17.3563481,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "646337e1-6fc5-46b9-8043-d4a70de25694",
+  "queueItemPriority": "Normal",
+  "processingExceptionReason": "No matching Booking.com destination found for: fhjkshsjhfahsjh",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "queueName": "TestQueue1",
+  "processingExceptionType": "BusinessException",
+  "queueItemReviewStatus": "None",
+  "transactionStatus": "Failed"
+}
+12/30/2026 16:26:35 => [Error] Business rule exception.No matching Booking.com destination found for: fhjkshsjhfahsjh
+{
+  "message": "Business rule exception.No matching Booking.com destination found for: fhjkshsjhfahsjh",
+  "level": "Error",
+  "logType": "User",
+  "timeStamp": "16:26:35",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "logF_TransactionID": "4",
+  "logF_TransactionNumber": "1",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "logF_TransactionStatus": "BusinessException",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:26:35 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:35",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:26:36 => [Information] Transaction Started
+{
+  "message": "Transaction Started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:26:36",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Started",
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "572b35e1-3735-4003-b110-fa22fa8302a8",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2dc33b977a444103b2afec9e9cc71552",
+  "queueName": "TestQueue1"
+}
+12/30/2026 16:26:36 => [Information] Processing Transaction Number: 2
+{
+  "message": "Processing Transaction Number: 2",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:36",
+  "fileName": "Main",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2dc33b977a444103b2afec9e9cc71552"
+}
+12/30/2026 16:26:36 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:36",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2dc33b977a444103b2afec9e9cc71552"
+}
+12/30/2026 16:26:36 => [Information] Request 5 | Started | Destination: Istanbul
+{
+  "message": "Request 5 | Started | Destination: Istanbul",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:36",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2dc33b977a444103b2afec9e9cc71552"
+}
+12/30/2026 16:26:36 => [Error] Reject Request with Too Many Rooms: Request 5 asks for 3 rooms for 2 travellers. Rooms cannot exceed travellers.
+in Framework\Process.xaml
+    at Throw "Reject Request with Too Many Rooms"
+    at Sequence "Then"
+    at If "Check if Rooms Exceed Travellers"
+    at Sequence "Process"
+    at Process "Process"
+
+--- .NET stack trace ---
+UiPath.Core.BusinessRuleException
+   at System.Activities.Statements.Throw.Execute(CodeActivityContext context)
+   at System.Activities.CodeActivity.InternalExecute(ActivityInstance instance, ActivityExecutor executor, BookmarkManager bookmarkManager)
+   at System.Activities.Runtime.ActivityExecutor.ExecuteActivityWorkItem.ExecuteBody(ActivityExecutor executor, BookmarkManager bookmarkManager, Location resultLocation)
+{
+  "message": "Reject Request with Too Many Rooms: Request 5 asks for 3 rooms for 2 travellers. Rooms cannot exceed travellers.\r\nin Framework\\Process.xaml\r\n    at Throw \"Reject Request with Too Many Rooms\"\r\n    at Sequence \"Then\"\r\n    at If \"Check if Rooms Exceed Travellers\"\r\n    at Sequence \"Process\"\r\n    at Process \"Process\"\r\n\r\n--- .NET stack trace ---\r\nUiPath.Core.BusinessRuleException\r\n   at System.Activities.Statements.Throw.Execute(CodeActivityContext context)\r\n   at System.Activities.CodeActivity.InternalExecute(ActivityInstance instance, ActivityExecutor executor, BookmarkManager bookmarkManager)\r\n   at System.Activities.Runtime.ActivityExecutor.ExecuteActivityWorkItem.ExecuteBody(ActivityExecutor executor, BookmarkManager bookmarkManager, Location resultLocation)",
+  "level": "Error",
+  "logType": "Default",
+  "timeStamp": "16:26:36",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2dc33b977a444103b2afec9e9cc71552"
+}
+12/30/2026 16:26:38 => [Information] Transaction Ended
+{
+  "message": "Transaction Ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:26:38",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Ended",
+  "transactionExecutionTime": 2.2690916,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "572b35e1-3735-4003-b110-fa22fa8302a8",
+  "queueItemPriority": "Normal",
+  "processingExceptionReason": "Request 5 asks for 3 rooms for 2 travellers. Rooms cannot exceed travellers.",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "queueName": "TestQueue1",
+  "processingExceptionType": "BusinessException",
+  "queueItemReviewStatus": "None",
+  "transactionStatus": "Failed"
+}
+12/30/2026 16:26:38 => [Error] Business rule exception.Request 5 asks for 3 rooms for 2 travellers. Rooms cannot exceed travellers.
+{
+  "message": "Business rule exception.Request 5 asks for 3 rooms for 2 travellers. Rooms cannot exceed travellers.",
+  "level": "Error",
+  "logType": "User",
+  "timeStamp": "16:26:38",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "logF_TransactionID": "5",
+  "logF_TransactionNumber": "2",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "logF_TransactionStatus": "BusinessException",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:26:38 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:38",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:26:38 => [Information] Transaction Started
+{
+  "message": "Transaction Started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:26:38",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Started",
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "31eca7c4-13e9-4267-af5f-bf4a5e660672",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-e82dd1637af4469eb2275e76cc769ab5",
+  "queueName": "TestQueue1"
+}
+12/30/2026 16:26:38 => [Information] Processing Transaction Number: 3
+{
+  "message": "Processing Transaction Number: 3",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:38",
+  "fileName": "Main",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-e82dd1637af4469eb2275e76cc769ab5"
+}
+12/30/2026 16:26:38 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:38",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-e82dd1637af4469eb2275e76cc769ab5"
+}
+12/30/2026 16:26:38 => [Information] Request 6 | Started | Destination: Hurghada
+{
+  "message": "Request 6 | Started | Destination: Hurghada",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:38",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-e82dd1637af4469eb2275e76cc769ab5"
+}
+12/30/2026 16:26:38 => [Error] Reject Request with Too Many Rooms: Request 6 asks for 4 rooms for 3 travellers. Rooms cannot exceed travellers.
+in Framework\Process.xaml
+    at Throw "Reject Request with Too Many Rooms"
+    at Sequence "Then"
+    at If "Check if Rooms Exceed Travellers"
+    at Sequence "Process"
+    at Process "Process"
+
+--- .NET stack trace ---
+UiPath.Core.BusinessRuleException
+   at System.Activities.Statements.Throw.Execute(CodeActivityContext context)
+   at System.Activities.CodeActivity.InternalExecute(ActivityInstance instance, ActivityExecutor executor, BookmarkManager bookmarkManager)
+   at System.Activities.Runtime.ActivityExecutor.ExecuteActivityWorkItem.ExecuteBody(ActivityExecutor executor, BookmarkManager bookmarkManager, Location resultLocation)
+{
+  "message": "Reject Request with Too Many Rooms: Request 6 asks for 4 rooms for 3 travellers. Rooms cannot exceed travellers.\r\nin Framework\\Process.xaml\r\n    at Throw \"Reject Request with Too Many Rooms\"\r\n    at Sequence \"Then\"\r\n    at If \"Check if Rooms Exceed Travellers\"\r\n    at Sequence \"Process\"\r\n    at Process \"Process\"\r\n\r\n--- .NET stack trace ---\r\nUiPath.Core.BusinessRuleException\r\n   at System.Activities.Statements.Throw.Execute(CodeActivityContext context)\r\n   at System.Activities.CodeActivity.InternalExecute(ActivityInstance instance, ActivityExecutor executor, BookmarkManager bookmarkManager)\r\n   at System.Activities.Runtime.ActivityExecutor.ExecuteActivityWorkItem.ExecuteBody(ActivityExecutor executor, BookmarkManager bookmarkManager, Location resultLocation)",
+  "level": "Error",
+  "logType": "Default",
+  "timeStamp": "16:26:38",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-e82dd1637af4469eb2275e76cc769ab5"
+}
+12/30/2026 16:26:40 => [Information] Transaction Ended
+{
+  "message": "Transaction Ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:26:40",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Ended",
+  "transactionExecutionTime": 1.7248598,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "31eca7c4-13e9-4267-af5f-bf4a5e660672",
+  "queueItemPriority": "Normal",
+  "processingExceptionReason": "Request 6 asks for 4 rooms for 3 travellers. Rooms cannot exceed travellers.",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "queueName": "TestQueue1",
+  "processingExceptionType": "BusinessException",
+  "queueItemReviewStatus": "None",
+  "transactionStatus": "Failed"
+}
+12/30/2026 16:26:40 => [Error] Business rule exception.Request 6 asks for 4 rooms for 3 travellers. Rooms cannot exceed travellers.
+{
+  "message": "Business rule exception.Request 6 asks for 4 rooms for 3 travellers. Rooms cannot exceed travellers.",
+  "level": "Error",
+  "logType": "User",
+  "timeStamp": "16:26:40",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "logF_TransactionID": "6",
+  "logF_TransactionNumber": "3",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "logF_TransactionStatus": "BusinessException",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:26:40 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:40",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:26:40 => [Information] Transaction Started
+{
+  "message": "Transaction Started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:26:40",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Started",
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "89c7b266-8a9c-4147-b26d-28807326deeb",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b",
+  "queueName": "TestQueue1"
+}
+12/30/2026 16:26:40 => [Information] Processing Transaction Number: 4
+{
+  "message": "Processing Transaction Number: 4",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:40",
+  "fileName": "Main",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:26:40 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:40",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:26:40 => [Information] Request 7 | Started | Destination: Mecca
+{
+  "message": "Request 7 | Started | Destination: Mecca",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:40",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:26:40 => [Information] Request 7 | Searching | Travellers: 6 | Rooms: 2
+{
+  "message": "Request 7 | Searching | Travellers: 6 | Rooms: 2",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:40",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:26:40 => [Information] Request 7 | Queue check-in: 2027-01-04 | Queue check-out: 2027-01-10
+{
+  "message": "Request 7 | Queue check-in: 2027-01-04 | Queue check-out: 2027-01-10",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:40",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:26:40 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html?selected_currency=EGP
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html?selected_currency=EGP",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:26:40",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/index.en-gb.html?selected_currency=EGP"
+}
+12/30/2026 16:26:49 => [Information] Selecting Monday, 4 January 2027 | Visible months: January 2027 / February 2027
+{
+  "message": "Selecting Monday, 4 January 2027 | Visible months: January 2027 / February 2027",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:49",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:26:51 => [Information] Selecting Sunday, 10 January 2027 | Visible months: January 2027 / February 2027
+{
+  "message": "Selecting Sunday, 10 January 2027 | Visible months: January 2027 / February 2027",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:26:51",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:27:02 => [Information] Request 7 | Search finished | Extracting up to 20 hotel rows
+{
+  "message": "Request 7 | Search finished | Extracting up to 20 hotel rows",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:02",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:27:02 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/searchresults.en-gb.html
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/searchresults.en-gb.html",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:27:02",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/searchresults.en-gb.html"
+}
+12/30/2026 16:27:05 => [Trace] Audit: Extract Data. From: <html app='chrome.exe' title='Booking.com: Hotels in *' />
+{
+  "message": "Audit: Extract Data. From: <html app='chrome.exe' title='Booking.com: Hotels in *' />",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:27:05",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "auditMessage": true,
+  "sourceUrl": "<html app='chrome.exe' title='Booking.com: Hotels in *' />",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b",
+  "activityType": "Extract Data"
+}
+12/30/2026 16:27:06 => [Information] Raw hotel rows extracted: 20
+{
+  "message": "Raw hotel rows extracted: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:06",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:27:06 => [Information] Complete hotels kept: 20
+{
+  "message": "Complete hotels kept: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:06",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:27:06 => [Information] Request 7 | Extraction finished | Complete hotel rows kept: 20
+{
+  "message": "Request 7 | Extraction finished | Complete hotel rows kept: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:06",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:27:06 => [Information] Request 7 | Complete hotel rows received: 20
+{
+  "message": "Request 7 | Complete hotel rows received: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:06",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:27:06 => [Information] Prepared hotel rows: 20
+{
+  "message": "Prepared hotel rows: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:06",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:27:06 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/sa/fndq-lkhlf-thnyn.en-gb.html?label=mkt123sc-b9825444-9aac-4ca3-9aa7-bf514c685727&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-04&checkout=2027-01-10&dest_id=-3096949&dest_type=city&group_adults=6&req_adults=6&no_rooms=2&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=price&srpvid=fb3b71921e62ef6630039926975daede&srepoch=1798640823&all_sr_blocks=1328020902_405391365_3_0_0_822129%2C1328020902_405391365_3_0_0_822129&highlighted_blocks=1328020902_405391365_3_0_0_822129%2C1328020902_405391365_3_0_0_822129&matching_block_id=1328020902_405391365_3_0_0_822129&sr_pri_blocks=1328020902_405391365_3_0_0_822129_30636%2C1328020902_405391365_3_0_0_822129_30636&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/sa/fndq-lkhlf-thnyn.en-gb.html?label=mkt123sc-b9825444-9aac-4ca3-9aa7-bf514c685727&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-04&checkout=2027-01-10&dest_id=-3096949&dest_type=city&group_adults=6&req_adults=6&no_rooms=2&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=price&srpvid=fb3b71921e62ef6630039926975daede&srepoch=1798640823&all_sr_blocks=1328020902_405391365_3_0_0_822129%2C1328020902_405391365_3_0_0_822129&highlighted_blocks=1328020902_405391365_3_0_0_822129%2C1328020902_405391365_3_0_0_822129&matching_block_id=1328020902_405391365_3_0_0_822129&sr_pri_blocks=1328020902_405391365_3_0_0_822129_30636%2C1328020902_405391365_3_0_0_822129_30636&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:27:06",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/sa/fndq-lkhlf-thnyn.en-gb.html?label=mkt123sc-b9825444-9aac-4ca3-9aa7-bf514c685727&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-04&checkout=2027-01-10&dest_id=-3096949&dest_type=city&group_adults=6&req_adults=6&no_rooms=2&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=price&srpvid=fb3b71921e62ef6630039926975daede&srepoch=1798640823&all_sr_blocks=1328020902_405391365_3_0_0_822129%2C1328020902_405391365_3_0_0_822129&highlighted_blocks=1328020902_405391365_3_0_0_822129%2C1328020902_405391365_3_0_0_822129&matching_block_id=1328020902_405391365_3_0_0_822129&sr_pri_blocks=1328020902_405391365_3_0_0_822129_30636%2C1328020902_405391365_3_0_0_822129_30636&from=searchresults"
+}
+12/30/2026 16:27:11 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/sa/sama-al-bayt.en-gb.html?label=mkt123sc-b9825444-9aac-4ca3-9aa7-bf514c685727&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-04&checkout=2027-01-10&dest_id=-3096949&dest_type=city&group_adults=6&req_adults=6&no_rooms=2&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=price&srpvid=fb3b71921e62ef6630039926975daede&srepoch=1798640823&all_sr_blocks=1698924901_441545716_4_0_0%2C1698924903_441545716_2_0_0&highlighted_blocks=1698924901_441545716_4_0_0%2C1698924903_441545716_2_0_0&matching_block_id=1698924901_441545716_4_0_0&sr_pri_blocks=1698924901_441545716_4_0_0__33600%2C1698924903_441545716_2_0_0__28800&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/sa/sama-al-bayt.en-gb.html?label=mkt123sc-b9825444-9aac-4ca3-9aa7-bf514c685727&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-04&checkout=2027-01-10&dest_id=-3096949&dest_type=city&group_adults=6&req_adults=6&no_rooms=2&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=price&srpvid=fb3b71921e62ef6630039926975daede&srepoch=1798640823&all_sr_blocks=1698924901_441545716_4_0_0%2C1698924903_441545716_2_0_0&highlighted_blocks=1698924901_441545716_4_0_0%2C1698924903_441545716_2_0_0&matching_block_id=1698924901_441545716_4_0_0&sr_pri_blocks=1698924901_441545716_4_0_0__33600%2C1698924903_441545716_2_0_0__28800&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:27:11",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/sa/sama-al-bayt.en-gb.html?label=mkt123sc-b9825444-9aac-4ca3-9aa7-bf514c685727&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-04&checkout=2027-01-10&dest_id=-3096949&dest_type=city&group_adults=6&req_adults=6&no_rooms=2&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=price&srpvid=fb3b71921e62ef6630039926975daede&srepoch=1798640823&all_sr_blocks=1698924901_441545716_4_0_0%2C1698924903_441545716_2_0_0&highlighted_blocks=1698924901_441545716_4_0_0%2C1698924903_441545716_2_0_0&matching_block_id=1698924901_441545716_4_0_0&sr_pri_blocks=1698924901_441545716_4_0_0__33600%2C1698924903_441545716_2_0_0__28800&from=searchresults"
+}
+12/30/2026 16:27:15 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/sa/fndq-lswlty-1.en-gb.html?label=mkt123sc-b9825444-9aac-4ca3-9aa7-bf514c685727&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-04&checkout=2027-01-10&dest_id=-3096949&dest_type=city&group_adults=6&req_adults=6&no_rooms=2&group_children=0&req_children=0&hpos=4&hapos=4&sr_order=price&srpvid=fb3b71921e62ef6630039926975daede&srepoch=1798640823&all_sr_blocks=1739748503_447211549_0_0_0%2C1739748503_447211549_0_0_0&highlighted_blocks=1739748503_447211549_0_0_0%2C1739748503_447211549_0_0_0&matching_block_id=1739748503_447211549_0_0_0&sr_pri_blocks=1739748503_447211549_0_0_0__33480%2C1739748503_447211549_0_0_0__33480&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/sa/fndq-lswlty-1.en-gb.html?label=mkt123sc-b9825444-9aac-4ca3-9aa7-bf514c685727&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-04&checkout=2027-01-10&dest_id=-3096949&dest_type=city&group_adults=6&req_adults=6&no_rooms=2&group_children=0&req_children=0&hpos=4&hapos=4&sr_order=price&srpvid=fb3b71921e62ef6630039926975daede&srepoch=1798640823&all_sr_blocks=1739748503_447211549_0_0_0%2C1739748503_447211549_0_0_0&highlighted_blocks=1739748503_447211549_0_0_0%2C1739748503_447211549_0_0_0&matching_block_id=1739748503_447211549_0_0_0&sr_pri_blocks=1739748503_447211549_0_0_0__33480%2C1739748503_447211549_0_0_0__33480&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:27:15",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/sa/fndq-lswlty-1.en-gb.html?label=mkt123sc-b9825444-9aac-4ca3-9aa7-bf514c685727&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-04&checkout=2027-01-10&dest_id=-3096949&dest_type=city&group_adults=6&req_adults=6&no_rooms=2&group_children=0&req_children=0&hpos=4&hapos=4&sr_order=price&srpvid=fb3b71921e62ef6630039926975daede&srepoch=1798640823&all_sr_blocks=1739748503_447211549_0_0_0%2C1739748503_447211549_0_0_0&highlighted_blocks=1739748503_447211549_0_0_0%2C1739748503_447211549_0_0_0&matching_block_id=1739748503_447211549_0_0_0&sr_pri_blocks=1739748503_447211549_0_0_0__33480%2C1739748503_447211549_0_0_0__33480&from=searchresults"
+}
+12/30/2026 16:27:20 => [Information] Request 7 | Hotel addresses collected: 3
+{
+  "message": "Request 7 | Hotel addresses collected: 3",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:20",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:27:21 => [Information] Request 7 | Saved 3 hotel rows to Data/Output\Request No 7\RecommendedHotels.xlsx
+{
+  "message": "Request 7 | Saved 3 hotel rows to Data/Output\\Request No 7\\RecommendedHotels.xlsx",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:21",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:27:26 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:27:26",
+  "fileName": "CreateWiseInvoice",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b",
+  "activityType": "Use Browser",
+  "targetUrl": "https://wise.com/us/invoice-generator/"
+}
+12/30/2026 16:27:47 => [Information] Request 7 | Success email sent with recommendations and invoice
+{
+  "message": "Request 7 | Success email sent with recommendations and invoice",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:47",
+  "fileName": "SendTravellerEmail",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a0417256e1874392a0a8a7786ffa533b"
+}
+12/30/2026 16:27:47 => [Information] Transaction Ended
+{
+  "message": "Transaction Ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:27:47",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Ended",
+  "transactionExecutionTime": 67.0645923,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "89c7b266-8a9c-4147-b26d-28807326deeb",
+  "queueItemPriority": "Normal",
+  "processingExceptionReason": "",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "queueName": "TestQueue1",
+  "processingExceptionType": "",
+  "queueItemReviewStatus": "None",
+  "transactionStatus": "Successful"
+}
+12/30/2026 16:27:47 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:47",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "logF_TransactionID": "7",
+  "logF_TransactionNumber": "4",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:27:47 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:47",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:27:47 => [Information] Transaction Started
+{
+  "message": "Transaction Started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:27:47",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Started",
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "573bfb95-72ee-4529-8b71-990afa4550c3",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524",
+  "queueName": "TestQueue1"
+}
+12/30/2026 16:27:47 => [Information] Processing Transaction Number: 5
+{
+  "message": "Processing Transaction Number: 5",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:47",
+  "fileName": "Main",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:27:47 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:47",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:27:47 => [Information] Request 8 | Started | Destination: Dubai
+{
+  "message": "Request 8 | Started | Destination: Dubai",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:47",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:27:47 => [Information] Request 8 | Searching | Travellers: 4 | Rooms: 2
+{
+  "message": "Request 8 | Searching | Travellers: 4 | Rooms: 2",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:47",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:27:47 => [Information] Request 8 | Queue check-in: 2027-01-05 | Queue check-out: 2027-01-11
+{
+  "message": "Request 8 | Queue check-in: 2027-01-05 | Queue check-out: 2027-01-11",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:47",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:27:48 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html?selected_currency=EGP
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html?selected_currency=EGP",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:27:48",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/index.en-gb.html?selected_currency=EGP"
+}
+12/30/2026 16:27:58 => [Information] Selecting Tuesday, 5 January 2027 | Visible months: January 2027 / February 2027
+{
+  "message": "Selecting Tuesday, 5 January 2027 | Visible months: January 2027 / February 2027",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:58",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:27:59 => [Information] Selecting Monday, 11 January 2027 | Visible months: January 2027 / February 2027
+{
+  "message": "Selecting Monday, 11 January 2027 | Visible months: January 2027 / February 2027",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:27:59",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:28:12 => [Information] Request 8 | Search finished | Extracting up to 20 hotel rows
+{
+  "message": "Request 8 | Search finished | Extracting up to 20 hotel rows",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:12",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:28:12 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/searchresults.en-gb.html
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/searchresults.en-gb.html",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:28:12",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/searchresults.en-gb.html"
+}
+12/30/2026 16:28:15 => [Trace] Audit: Extract Data. From: <html app='chrome.exe' title='Booking.com: Hotels in *' />
+{
+  "message": "Audit: Extract Data. From: <html app='chrome.exe' title='Booking.com: Hotels in *' />",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:28:15",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "auditMessage": true,
+  "sourceUrl": "<html app='chrome.exe' title='Booking.com: Hotels in *' />",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524",
+  "activityType": "Extract Data"
+}
+12/30/2026 16:28:16 => [Information] Raw hotel rows extracted: 20
+{
+  "message": "Raw hotel rows extracted: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:16",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:28:16 => [Information] Complete hotels kept: 19
+{
+  "message": "Complete hotels kept: 19",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:16",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:28:16 => [Information] Request 8 | Extraction finished | Complete hotel rows kept: 19
+{
+  "message": "Request 8 | Extraction finished | Complete hotel rows kept: 19",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:16",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:28:16 => [Information] Request 8 | Complete hotel rows received: 19
+{
+  "message": "Request 8 | Complete hotel rows received: 19",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:16",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:28:16 => [Information] Prepared hotel rows: 19
+{
+  "message": "Prepared hotel rows: 19",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:16",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:28:16 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/ae/the-star-dby.en-gb.html?label=mkt123sc-ae00fa29-cec8-4ca4-aa59-79e84c01394a&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-05&checkout=2027-01-11&dest_id=-782831&dest_type=city&group_adults=4&req_adults=4&no_rooms=2&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=price&srpvid=4eb4a06b7a572844500d52c0b49d34a5&srepoch=1798640893&all_sr_blocks=1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0&highlighted_blocks=1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0&matching_block_id=1384426801_414219545_1_0_0&sr_pri_blocks=1384426801_414219545_1_0_0__2400%2C1384426801_414219545_1_0_0__2400%2C1384426801_414219545_1_0_0__2400%2C1384426801_414219545_1_0_0__2400&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/ae/the-star-dby.en-gb.html?label=mkt123sc-ae00fa29-cec8-4ca4-aa59-79e84c01394a&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-05&checkout=2027-01-11&dest_id=-782831&dest_type=city&group_adults=4&req_adults=4&no_rooms=2&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=price&srpvid=4eb4a06b7a572844500d52c0b49d34a5&srepoch=1798640893&all_sr_blocks=1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0&highlighted_blocks=1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0&matching_block_id=1384426801_414219545_1_0_0&sr_pri_blocks=1384426801_414219545_1_0_0__2400%2C1384426801_414219545_1_0_0__2400%2C1384426801_414219545_1_0_0__2400%2C1384426801_414219545_1_0_0__2400&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:28:16",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/ae/the-star-dby.en-gb.html?label=mkt123sc-ae00fa29-cec8-4ca4-aa59-79e84c01394a&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-05&checkout=2027-01-11&dest_id=-782831&dest_type=city&group_adults=4&req_adults=4&no_rooms=2&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=price&srpvid=4eb4a06b7a572844500d52c0b49d34a5&srepoch=1798640893&all_sr_blocks=1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0&highlighted_blocks=1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0%2C1384426801_414219545_1_0_0&matching_block_id=1384426801_414219545_1_0_0&sr_pri_blocks=1384426801_414219545_1_0_0__2400%2C1384426801_414219545_1_0_0__2400%2C1384426801_414219545_1_0_0__2400%2C1384426801_414219545_1_0_0__2400&from=searchresults"
+}
+12/30/2026 16:28:21 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/ae/burjaman-metro-premium-holiday-homes.en-gb.html?label=mkt123sc-ae00fa29-cec8-4ca4-aa59-79e84c01394a&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-05&checkout=2027-01-11&dest_id=-782831&dest_type=city&group_adults=4&req_adults=4&no_rooms=2&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=price&srpvid=4eb4a06b7a572844500d52c0b49d34a5&srepoch=1798640893&all_sr_blocks=1621710101_432972365_4_0_0&highlighted_blocks=1621710101_432972365_4_0_0&matching_block_id=1621710101_432972365_4_0_0&sr_pri_blocks=1621710101_432972365_4_0_0__66960&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/ae/burjaman-metro-premium-holiday-homes.en-gb.html?label=mkt123sc-ae00fa29-cec8-4ca4-aa59-79e84c01394a&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-05&checkout=2027-01-11&dest_id=-782831&dest_type=city&group_adults=4&req_adults=4&no_rooms=2&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=price&srpvid=4eb4a06b7a572844500d52c0b49d34a5&srepoch=1798640893&all_sr_blocks=1621710101_432972365_4_0_0&highlighted_blocks=1621710101_432972365_4_0_0&matching_block_id=1621710101_432972365_4_0_0&sr_pri_blocks=1621710101_432972365_4_0_0__66960&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:28:21",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/ae/burjaman-metro-premium-holiday-homes.en-gb.html?label=mkt123sc-ae00fa29-cec8-4ca4-aa59-79e84c01394a&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-05&checkout=2027-01-11&dest_id=-782831&dest_type=city&group_adults=4&req_adults=4&no_rooms=2&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=price&srpvid=4eb4a06b7a572844500d52c0b49d34a5&srepoch=1798640893&all_sr_blocks=1621710101_432972365_4_0_0&highlighted_blocks=1621710101_432972365_4_0_0&matching_block_id=1621710101_432972365_4_0_0&sr_pri_blocks=1621710101_432972365_4_0_0__66960&from=searchresults"
+}
+12/30/2026 16:28:26 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/ae/united-holiday-homes.en-gb.html?label=mkt123sc-ae00fa29-cec8-4ca4-aa59-79e84c01394a&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-05&checkout=2027-01-11&dest_id=-782831&dest_type=city&group_adults=4&req_adults=4&no_rooms=2&group_children=0&req_children=0&hpos=6&hapos=6&sr_order=price&srpvid=4eb4a06b7a572844500d52c0b49d34a5&srepoch=1798640893&all_sr_blocks=1604097301_431349820_4_0_0&highlighted_blocks=1604097301_431349820_4_0_0&matching_block_id=1604097301_431349820_4_0_0&sr_pri_blocks=1604097301_431349820_4_0_0__86400&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/ae/united-holiday-homes.en-gb.html?label=mkt123sc-ae00fa29-cec8-4ca4-aa59-79e84c01394a&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-05&checkout=2027-01-11&dest_id=-782831&dest_type=city&group_adults=4&req_adults=4&no_rooms=2&group_children=0&req_children=0&hpos=6&hapos=6&sr_order=price&srpvid=4eb4a06b7a572844500d52c0b49d34a5&srepoch=1798640893&all_sr_blocks=1604097301_431349820_4_0_0&highlighted_blocks=1604097301_431349820_4_0_0&matching_block_id=1604097301_431349820_4_0_0&sr_pri_blocks=1604097301_431349820_4_0_0__86400&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:28:26",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/ae/united-holiday-homes.en-gb.html?label=mkt123sc-ae00fa29-cec8-4ca4-aa59-79e84c01394a&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-05&checkout=2027-01-11&dest_id=-782831&dest_type=city&group_adults=4&req_adults=4&no_rooms=2&group_children=0&req_children=0&hpos=6&hapos=6&sr_order=price&srpvid=4eb4a06b7a572844500d52c0b49d34a5&srepoch=1798640893&all_sr_blocks=1604097301_431349820_4_0_0&highlighted_blocks=1604097301_431349820_4_0_0&matching_block_id=1604097301_431349820_4_0_0&sr_pri_blocks=1604097301_431349820_4_0_0__86400&from=searchresults"
+}
+12/30/2026 16:28:31 => [Information] Request 8 | Hotel addresses collected: 3
+{
+  "message": "Request 8 | Hotel addresses collected: 3",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:31",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:28:31 => [Information] Request 8 | Saved 3 hotel rows to Data/Output\Request No 8\RecommendedHotels.xlsx
+{
+  "message": "Request 8 | Saved 3 hotel rows to Data/Output\\Request No 8\\RecommendedHotels.xlsx",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:31",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:28:36 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:28:36",
+  "fileName": "CreateWiseInvoice",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524",
+  "activityType": "Use Browser",
+  "targetUrl": "https://wise.com/us/invoice-generator/"
+}
+12/30/2026 16:28:56 => [Information] Request 8 | Success email sent with recommendations and invoice
+{
+  "message": "Request 8 | Success email sent with recommendations and invoice",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:56",
+  "fileName": "SendTravellerEmail",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb0dedb5dbd14f04ba18e15b11ca0524"
+}
+12/30/2026 16:28:56 => [Information] Transaction Ended
+{
+  "message": "Transaction Ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:28:56",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Ended",
+  "transactionExecutionTime": 68.9355593,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "573bfb95-72ee-4529-8b71-990afa4550c3",
+  "queueItemPriority": "Normal",
+  "processingExceptionReason": "",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "queueName": "TestQueue1",
+  "processingExceptionType": "",
+  "queueItemReviewStatus": "None",
+  "transactionStatus": "Successful"
+}
+12/30/2026 16:28:56 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:56",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "logF_TransactionID": "8",
+  "logF_TransactionNumber": "5",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:28:56 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:56",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:28:56 => [Information] Transaction Started
+{
+  "message": "Transaction Started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:28:56",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Started",
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "230180df-dfee-4db7-9d05-fb06bfbe8365",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497",
+  "queueName": "TestQueue1"
+}
+12/30/2026 16:28:56 => [Information] Processing Transaction Number: 6
+{
+  "message": "Processing Transaction Number: 6",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:56",
+  "fileName": "Main",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:28:56 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:56",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:28:56 => [Information] Request 9 | Started | Destination: Cairo
+{
+  "message": "Request 9 | Started | Destination: Cairo",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:56",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:28:56 => [Information] Request 9 | Searching | Travellers: 7 | Rooms: 4
+{
+  "message": "Request 9 | Searching | Travellers: 7 | Rooms: 4",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:56",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:28:56 => [Information] Request 9 | Queue check-in: 2027-01-06 | Queue check-out: 2027-01-12
+{
+  "message": "Request 9 | Queue check-in: 2027-01-06 | Queue check-out: 2027-01-12",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:28:56",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:28:57 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html?selected_currency=EGP
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html?selected_currency=EGP",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:28:57",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/index.en-gb.html?selected_currency=EGP"
+}
+12/30/2026 16:29:06 => [Information] Selecting Wednesday, 6 January 2027 | Visible months: January 2027 / February 2027
+{
+  "message": "Selecting Wednesday, 6 January 2027 | Visible months: January 2027 / February 2027",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:29:06",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:29:07 => [Information] Selecting Tuesday, 12 January 2027 | Visible months: January 2027 / February 2027
+{
+  "message": "Selecting Tuesday, 12 January 2027 | Visible months: January 2027 / February 2027",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:29:07",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:29:18 => [Information] Request 9 | Search finished | Extracting up to 20 hotel rows
+{
+  "message": "Request 9 | Search finished | Extracting up to 20 hotel rows",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:29:18",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:29:18 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/searchresults.en-gb.html
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/searchresults.en-gb.html",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:29:18",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/searchresults.en-gb.html"
+}
+12/30/2026 16:29:21 => [Trace] Audit: Extract Data. From: <html app='chrome.exe' title='Booking.com: Hotels in *' />
+{
+  "message": "Audit: Extract Data. From: <html app='chrome.exe' title='Booking.com: Hotels in *' />",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:29:21",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "auditMessage": true,
+  "sourceUrl": "<html app='chrome.exe' title='Booking.com: Hotels in *' />",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497",
+  "activityType": "Extract Data"
+}
+12/30/2026 16:29:22 => [Information] Raw hotel rows extracted: 20
+{
+  "message": "Raw hotel rows extracted: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:29:22",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:29:22 => [Information] Complete hotels kept: 20
+{
+  "message": "Complete hotels kept: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:29:22",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:29:22 => [Information] Request 9 | Extraction finished | Complete hotel rows kept: 20
+{
+  "message": "Request 9 | Extraction finished | Complete hotel rows kept: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:29:22",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:29:22 => [Information] Request 9 | Complete hotel rows received: 20
+{
+  "message": "Request 9 | Complete hotel rows received: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:29:22",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:29:22 => [Information] Prepared hotel rows: 20
+{
+  "message": "Prepared hotel rows: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:29:22",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:29:22 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/eg/scared-pyramids-view.en-gb.html?label=mkt123sc-8422633e-728a-46e7-98f5-8b30b35d35bb&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-06&checkout=2027-01-12&dest_id=-290692&dest_type=city&group_adults=7&req_adults=7&no_rooms=4&group_children=0&req_children=0&hpos=7&hapos=7&sr_order=bayesian_review_score&srpvid=0c14ddb3a0c5912c4b4b6505fb3ce551&srepoch=1798640959&all_sr_blocks=1617687107_441850507_4_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664&highlighted_blocks=1617687107_441850507_4_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664&matching_block_id=1617687107_441850507_4_2_0_1739664&sr_pri_blocks=1617687107_441850507_4_2_0_1739664_135944%2C1617687101_441850507_1_2_0_1739664_106006%2C1617687101_441850507_1_2_0_1739664_106006%2C1617687101_441850507_1_2_0_1739664_106006&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/eg/scared-pyramids-view.en-gb.html?label=mkt123sc-8422633e-728a-46e7-98f5-8b30b35d35bb&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-06&checkout=2027-01-12&dest_id=-290692&dest_type=city&group_adults=7&req_adults=7&no_rooms=4&group_children=0&req_children=0&hpos=7&hapos=7&sr_order=bayesian_review_score&srpvid=0c14ddb3a0c5912c4b4b6505fb3ce551&srepoch=1798640959&all_sr_blocks=1617687107_441850507_4_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664&highlighted_blocks=1617687107_441850507_4_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664&matching_block_id=1617687107_441850507_4_2_0_1739664&sr_pri_blocks=1617687107_441850507_4_2_0_1739664_135944%2C1617687101_441850507_1_2_0_1739664_106006%2C1617687101_441850507_1_2_0_1739664_106006%2C1617687101_441850507_1_2_0_1739664_106006&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:29:22",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/eg/scared-pyramids-view.en-gb.html?label=mkt123sc-8422633e-728a-46e7-98f5-8b30b35d35bb&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-06&checkout=2027-01-12&dest_id=-290692&dest_type=city&group_adults=7&req_adults=7&no_rooms=4&group_children=0&req_children=0&hpos=7&hapos=7&sr_order=bayesian_review_score&srpvid=0c14ddb3a0c5912c4b4b6505fb3ce551&srepoch=1798640959&all_sr_blocks=1617687107_441850507_4_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664&highlighted_blocks=1617687107_441850507_4_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664%2C1617687101_441850507_1_2_0_1739664&matching_block_id=1617687107_441850507_4_2_0_1739664&sr_pri_blocks=1617687107_441850507_4_2_0_1739664_135944%2C1617687101_441850507_1_2_0_1739664_106006%2C1617687101_441850507_1_2_0_1739664_106006%2C1617687101_441850507_1_2_0_1739664_106006&from=searchresults"
+}
+12/30/2026 16:29:27 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/eg/50-off-3br-on-fully-equipped-compound.en-gb.html?label=mkt123sc-8422633e-728a-46e7-98f5-8b30b35d35bb&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-06&checkout=2027-01-12&dest_id=-290692&dest_type=city&group_adults=7&req_adults=7&no_rooms=4&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=bayesian_review_score&srpvid=0c14ddb3a0c5912c4b4b6505fb3ce551&srepoch=1798640959&all_sr_blocks=1014426301_377702732_7_0_0&highlighted_blocks=1014426301_377702732_7_0_0&matching_block_id=1014426301_377702732_7_0_0&sr_pri_blocks=1014426301_377702732_7_0_0__64385&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/eg/50-off-3br-on-fully-equipped-compound.en-gb.html?label=mkt123sc-8422633e-728a-46e7-98f5-8b30b35d35bb&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-06&checkout=2027-01-12&dest_id=-290692&dest_type=city&group_adults=7&req_adults=7&no_rooms=4&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=bayesian_review_score&srpvid=0c14ddb3a0c5912c4b4b6505fb3ce551&srepoch=1798640959&all_sr_blocks=1014426301_377702732_7_0_0&highlighted_blocks=1014426301_377702732_7_0_0&matching_block_id=1014426301_377702732_7_0_0&sr_pri_blocks=1014426301_377702732_7_0_0__64385&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:29:27",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/eg/50-off-3br-on-fully-equipped-compound.en-gb.html?label=mkt123sc-8422633e-728a-46e7-98f5-8b30b35d35bb&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-06&checkout=2027-01-12&dest_id=-290692&dest_type=city&group_adults=7&req_adults=7&no_rooms=4&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=bayesian_review_score&srpvid=0c14ddb3a0c5912c4b4b6505fb3ce551&srepoch=1798640959&all_sr_blocks=1014426301_377702732_7_0_0&highlighted_blocks=1014426301_377702732_7_0_0&matching_block_id=1014426301_377702732_7_0_0&sr_pri_blocks=1014426301_377702732_7_0_0__64385&from=searchresults"
+}
+12/30/2026 16:29:32 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/eg/munirs-residence-4.en-gb.html?label=mkt123sc-8422633e-728a-46e7-98f5-8b30b35d35bb&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-06&checkout=2027-01-12&dest_id=-290692&dest_type=city&group_adults=7&req_adults=7&no_rooms=4&group_children=0&req_children=0&hpos=8&hapos=8&sr_order=bayesian_review_score&srpvid=0c14ddb3a0c5912c4b4b6505fb3ce551&srepoch=1798640959&all_sr_blocks=1704857606_442118675_2_0_0%2C1704857603_442118675_2_0_0%2C1704857620_442118675_2_0_0%2C1704857607_442118675_2_0_0&highlighted_blocks=1704857606_442118675_2_0_0%2C1704857603_442118675_2_0_0%2C1704857620_442118675_2_0_0%2C1704857607_442118675_2_0_0&matching_block_id=1704857606_442118675_2_0_0&sr_pri_blocks=1704857606_442118675_2_0_0__20120%2C1704857603_442118675_2_0_0__20120%2C1704857620_442118675_2_0_0__20120%2C1704857607_442118675_2_0_0__20120&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/eg/munirs-residence-4.en-gb.html?label=mkt123sc-8422633e-728a-46e7-98f5-8b30b35d35bb&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-06&checkout=2027-01-12&dest_id=-290692&dest_type=city&group_adults=7&req_adults=7&no_rooms=4&group_children=0&req_children=0&hpos=8&hapos=8&sr_order=bayesian_review_score&srpvid=0c14ddb3a0c5912c4b4b6505fb3ce551&srepoch=1798640959&all_sr_blocks=1704857606_442118675_2_0_0%2C1704857603_442118675_2_0_0%2C1704857620_442118675_2_0_0%2C1704857607_442118675_2_0_0&highlighted_blocks=1704857606_442118675_2_0_0%2C1704857603_442118675_2_0_0%2C1704857620_442118675_2_0_0%2C1704857607_442118675_2_0_0&matching_block_id=1704857606_442118675_2_0_0&sr_pri_blocks=1704857606_442118675_2_0_0__20120%2C1704857603_442118675_2_0_0__20120%2C1704857620_442118675_2_0_0__20120%2C1704857607_442118675_2_0_0__20120&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:29:32",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/eg/munirs-residence-4.en-gb.html?label=mkt123sc-8422633e-728a-46e7-98f5-8b30b35d35bb&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-06&checkout=2027-01-12&dest_id=-290692&dest_type=city&group_adults=7&req_adults=7&no_rooms=4&group_children=0&req_children=0&hpos=8&hapos=8&sr_order=bayesian_review_score&srpvid=0c14ddb3a0c5912c4b4b6505fb3ce551&srepoch=1798640959&all_sr_blocks=1704857606_442118675_2_0_0%2C1704857603_442118675_2_0_0%2C1704857620_442118675_2_0_0%2C1704857607_442118675_2_0_0&highlighted_blocks=1704857606_442118675_2_0_0%2C1704857603_442118675_2_0_0%2C1704857620_442118675_2_0_0%2C1704857607_442118675_2_0_0&matching_block_id=1704857606_442118675_2_0_0&sr_pri_blocks=1704857606_442118675_2_0_0__20120%2C1704857603_442118675_2_0_0__20120%2C1704857620_442118675_2_0_0__20120%2C1704857607_442118675_2_0_0__20120&from=searchresults"
+}
+12/30/2026 16:29:38 => [Information] Request 9 | Hotel addresses collected: 3
+{
+  "message": "Request 9 | Hotel addresses collected: 3",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:29:38",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:29:38 => [Information] Request 9 | Saved 3 hotel rows to Data/Output\Request No 9\RecommendedHotels.xlsx
+{
+  "message": "Request 9 | Saved 3 hotel rows to Data/Output\\Request No 9\\RecommendedHotels.xlsx",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:29:38",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:29:42 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:29:42",
+  "fileName": "CreateWiseInvoice",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497",
+  "activityType": "Use Browser",
+  "targetUrl": "https://wise.com/us/invoice-generator/"
+}
+12/30/2026 16:30:01 => [Information] Request 9 | Success email sent with recommendations and invoice
+{
+  "message": "Request 9 | Success email sent with recommendations and invoice",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:01",
+  "fileName": "SendTravellerEmail",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-2a68a6c9d88a487bac604bb4e6277497"
+}
+12/30/2026 16:30:01 => [Information] Transaction Ended
+{
+  "message": "Transaction Ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:30:01",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Ended",
+  "transactionExecutionTime": 65.2571756,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "230180df-dfee-4db7-9d05-fb06bfbe8365",
+  "queueItemPriority": "Normal",
+  "processingExceptionReason": "",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "queueName": "TestQueue1",
+  "processingExceptionType": "",
+  "queueItemReviewStatus": "None",
+  "transactionStatus": "Successful"
+}
+12/30/2026 16:30:01 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:01",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "logF_TransactionID": "9",
+  "logF_TransactionNumber": "6",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:30:01 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:01",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:30:02 => [Information] Transaction Started
+{
+  "message": "Transaction Started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:30:02",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Started",
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "ed3b702f-c77e-4228-93b1-2809a8ef3fb3",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0",
+  "queueName": "TestQueue1"
+}
+12/30/2026 16:30:02 => [Information] Processing Transaction Number: 7
+{
+  "message": "Processing Transaction Number: 7",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:02",
+  "fileName": "Main",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:02 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:02",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:02 => [Information] Request 10 | Started | Destination: Istanbul
+{
+  "message": "Request 10 | Started | Destination: Istanbul",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:02",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:02 => [Information] Request 10 | Searching | Travellers: 6 | Rooms: 3
+{
+  "message": "Request 10 | Searching | Travellers: 6 | Rooms: 3",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:02",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:02 => [Information] Request 10 | Queue check-in: 2027-01-07 | Queue check-out: 2027-01-13
+{
+  "message": "Request 10 | Queue check-in: 2027-01-07 | Queue check-out: 2027-01-13",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:02",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:02 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html?selected_currency=EGP
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/index.en-gb.html?selected_currency=EGP",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:30:02",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/index.en-gb.html?selected_currency=EGP"
+}
+12/30/2026 16:30:11 => [Information] Selecting Thursday, 7 January 2027 | Visible months: January 2027 / February 2027
+{
+  "message": "Selecting Thursday, 7 January 2027 | Visible months: January 2027 / February 2027",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:11",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:13 => [Information] Selecting Wednesday, 13 January 2027 | Visible months: January 2027 / February 2027
+{
+  "message": "Selecting Wednesday, 13 January 2027 | Visible months: January 2027 / February 2027",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:13",
+  "fileName": "SearchHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:24 => [Information] Request 10 | Search finished | Extracting up to 20 hotel rows
+{
+  "message": "Request 10 | Search finished | Extracting up to 20 hotel rows",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:24",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:24 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/searchresults.en-gb.html
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/searchresults.en-gb.html",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:30:24",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/searchresults.en-gb.html"
+}
+12/30/2026 16:30:27 => [Trace] Audit: Extract Data. From: <html app='chrome.exe' title='Booking.com: Hotels in *' />
+{
+  "message": "Audit: Extract Data. From: <html app='chrome.exe' title='Booking.com: Hotels in *' />",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:30:27",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "auditMessage": true,
+  "sourceUrl": "<html app='chrome.exe' title='Booking.com: Hotels in *' />",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0",
+  "activityType": "Extract Data"
+}
+12/30/2026 16:30:28 => [Information] Raw hotel rows extracted: 20
+{
+  "message": "Raw hotel rows extracted: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:28",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:28 => [Information] Complete hotels kept: 20
+{
+  "message": "Complete hotels kept: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:28",
+  "fileName": "ExtractHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:28 => [Information] Request 10 | Extraction finished | Complete hotel rows kept: 20
+{
+  "message": "Request 10 | Extraction finished | Complete hotel rows kept: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:28",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:28 => [Information] Request 10 | Complete hotel rows received: 20
+{
+  "message": "Request 10 | Complete hotel rows received: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:28",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:28 => [Information] Prepared hotel rows: 20
+{
+  "message": "Prepared hotel rows: 20",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:28",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:28 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/tr/hacibayramhotel.en-gb.html?label=mkt123sc-8ae24176-c015-4d8d-9540-9dcf95e87e73&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-07&checkout=2027-01-13&dest_id=-755070&dest_type=city&group_adults=6&req_adults=6&no_rooms=3&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=bayesian_review_score&srpvid=de9c26d3f6da3a04933cf94610272b49&srepoch=1798641025&all_sr_blocks=888825408_358835738_2_1_0%2C888825402_358835738_2_1_0%2C888825402_358835738_2_1_0&highlighted_blocks=888825408_358835738_2_1_0%2C888825402_358835738_2_1_0%2C888825402_358835738_2_1_0&matching_block_id=888825408_358835738_2_1_0&sr_pri_blocks=888825408_358835738_2_1_0__67240%2C888825402_358835738_2_1_0__80735%2C888825402_358835738_2_1_0__80735&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/tr/hacibayramhotel.en-gb.html?label=mkt123sc-8ae24176-c015-4d8d-9540-9dcf95e87e73&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-07&checkout=2027-01-13&dest_id=-755070&dest_type=city&group_adults=6&req_adults=6&no_rooms=3&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=bayesian_review_score&srpvid=de9c26d3f6da3a04933cf94610272b49&srepoch=1798641025&all_sr_blocks=888825408_358835738_2_1_0%2C888825402_358835738_2_1_0%2C888825402_358835738_2_1_0&highlighted_blocks=888825408_358835738_2_1_0%2C888825402_358835738_2_1_0%2C888825402_358835738_2_1_0&matching_block_id=888825408_358835738_2_1_0&sr_pri_blocks=888825408_358835738_2_1_0__67240%2C888825402_358835738_2_1_0__80735%2C888825402_358835738_2_1_0__80735&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:30:28",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/tr/hacibayramhotel.en-gb.html?label=mkt123sc-8ae24176-c015-4d8d-9540-9dcf95e87e73&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-07&checkout=2027-01-13&dest_id=-755070&dest_type=city&group_adults=6&req_adults=6&no_rooms=3&group_children=0&req_children=0&hpos=2&hapos=2&sr_order=bayesian_review_score&srpvid=de9c26d3f6da3a04933cf94610272b49&srepoch=1798641025&all_sr_blocks=888825408_358835738_2_1_0%2C888825402_358835738_2_1_0%2C888825402_358835738_2_1_0&highlighted_blocks=888825408_358835738_2_1_0%2C888825402_358835738_2_1_0%2C888825402_358835738_2_1_0&matching_block_id=888825408_358835738_2_1_0&sr_pri_blocks=888825408_358835738_2_1_0__67240%2C888825402_358835738_2_1_0__80735%2C888825402_358835738_2_1_0__80735&from=searchresults"
+}
+12/30/2026 16:30:33 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/tr/golden-horn-istanbul.en-gb.html?label=mkt123sc-8ae24176-c015-4d8d-9540-9dcf95e87e73&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-07&checkout=2027-01-13&dest_id=-755070&dest_type=city&group_adults=6&req_adults=6&no_rooms=3&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=bayesian_review_score&srpvid=de9c26d3f6da3a04933cf94610272b49&srepoch=1798641025&all_sr_blocks=30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255&highlighted_blocks=30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255&matching_block_id=30248801_88797133_2_0_0_914255&sr_pri_blocks=30248801_88797133_2_0_0_914255_106518%2C30248801_88797133_2_0_0_914255_106518%2C30248801_88797133_2_0_0_914255_106518&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/tr/golden-horn-istanbul.en-gb.html?label=mkt123sc-8ae24176-c015-4d8d-9540-9dcf95e87e73&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-07&checkout=2027-01-13&dest_id=-755070&dest_type=city&group_adults=6&req_adults=6&no_rooms=3&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=bayesian_review_score&srpvid=de9c26d3f6da3a04933cf94610272b49&srepoch=1798641025&all_sr_blocks=30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255&highlighted_blocks=30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255&matching_block_id=30248801_88797133_2_0_0_914255&sr_pri_blocks=30248801_88797133_2_0_0_914255_106518%2C30248801_88797133_2_0_0_914255_106518%2C30248801_88797133_2_0_0_914255_106518&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:30:33",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/tr/golden-horn-istanbul.en-gb.html?label=mkt123sc-8ae24176-c015-4d8d-9540-9dcf95e87e73&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-07&checkout=2027-01-13&dest_id=-755070&dest_type=city&group_adults=6&req_adults=6&no_rooms=3&group_children=0&req_children=0&hpos=1&hapos=1&sr_order=bayesian_review_score&srpvid=de9c26d3f6da3a04933cf94610272b49&srepoch=1798641025&all_sr_blocks=30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255&highlighted_blocks=30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255%2C30248801_88797133_2_0_0_914255&matching_block_id=30248801_88797133_2_0_0_914255&sr_pri_blocks=30248801_88797133_2_0_0_914255_106518%2C30248801_88797133_2_0_0_914255_106518%2C30248801_88797133_2_0_0_914255_106518&from=searchresults"
+}
+12/30/2026 16:30:38 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/tr/white-house.en-gb.html?label=mkt123sc-8ae24176-c015-4d8d-9540-9dcf95e87e73&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-07&checkout=2027-01-13&dest_id=-755070&dest_type=city&group_adults=6&req_adults=6&no_rooms=3&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=bayesian_review_score&srpvid=de9c26d3f6da3a04933cf94610272b49&srepoch=1798641025&all_sr_blocks=19192302_186323223_0_1_0%2C19192302_186323223_0_1_0%2C19192302_186323223_0_1_0&highlighted_blocks=19192302_186323223_0_1_0%2C19192302_186323223_0_1_0%2C19192302_186323223_0_1_0&matching_block_id=19192302_186323223_0_1_0&sr_pri_blocks=19192302_186323223_0_1_0__106369%2C19192302_186323223_0_1_0__106369%2C19192302_186323223_0_1_0__106369&from=searchresults
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://www.booking.com/hotel/tr/white-house.en-gb.html?label=mkt123sc-8ae24176-c015-4d8d-9540-9dcf95e87e73&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-07&checkout=2027-01-13&dest_id=-755070&dest_type=city&group_adults=6&req_adults=6&no_rooms=3&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=bayesian_review_score&srpvid=de9c26d3f6da3a04933cf94610272b49&srepoch=1798641025&all_sr_blocks=19192302_186323223_0_1_0%2C19192302_186323223_0_1_0%2C19192302_186323223_0_1_0&highlighted_blocks=19192302_186323223_0_1_0%2C19192302_186323223_0_1_0%2C19192302_186323223_0_1_0&matching_block_id=19192302_186323223_0_1_0&sr_pri_blocks=19192302_186323223_0_1_0__106369%2C19192302_186323223_0_1_0__106369%2C19192302_186323223_0_1_0__106369&from=searchresults",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:30:38",
+  "fileName": "GenerateRecommendedHotels",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0",
+  "activityType": "Use Browser",
+  "targetUrl": "https://www.booking.com/hotel/tr/white-house.en-gb.html?label=mkt123sc-8ae24176-c015-4d8d-9540-9dcf95e87e73&aid=304142&ucfs=1&arphpl=1&checkin=2027-01-07&checkout=2027-01-13&dest_id=-755070&dest_type=city&group_adults=6&req_adults=6&no_rooms=3&group_children=0&req_children=0&hpos=3&hapos=3&sr_order=bayesian_review_score&srpvid=de9c26d3f6da3a04933cf94610272b49&srepoch=1798641025&all_sr_blocks=19192302_186323223_0_1_0%2C19192302_186323223_0_1_0%2C19192302_186323223_0_1_0&highlighted_blocks=19192302_186323223_0_1_0%2C19192302_186323223_0_1_0%2C19192302_186323223_0_1_0&matching_block_id=19192302_186323223_0_1_0&sr_pri_blocks=19192302_186323223_0_1_0__106369%2C19192302_186323223_0_1_0__106369%2C19192302_186323223_0_1_0__106369&from=searchresults"
+}
+12/30/2026 16:30:43 => [Information] Request 10 | Hotel addresses collected: 3
+{
+  "message": "Request 10 | Hotel addresses collected: 3",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:43",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:43 => [Information] Request 10 | Saved 3 hotel rows to Data/Output\Request No 10\RecommendedHotels.xlsx
+{
+  "message": "Request 10 | Saved 3 hotel rows to Data/Output\\Request No 10\\RecommendedHotels.xlsx",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:30:43",
+  "fileName": "Process",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:30:47 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:30:47",
+  "fileName": "CreateWiseInvoice",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0",
+  "activityType": "Use Browser",
+  "targetUrl": "https://wise.com/us/invoice-generator/"
+}
+12/30/2026 16:31:08 => [Information] Request 10 | Success email sent with recommendations and invoice
+{
+  "message": "Request 10 | Success email sent with recommendations and invoice",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:31:08",
+  "fileName": "SendTravellerEmail",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-eb06e5a551f7463490a1456073987ab0"
+}
+12/30/2026 16:31:08 => [Information] Transaction Ended
+{
+  "message": "Transaction Ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:31:08",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "transactionState": "Ended",
+  "transactionExecutionTime": 66.2080298,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "transactionId": "ed3b702f-c77e-4228-93b1-2809a8ef3fb3",
+  "queueItemPriority": "Normal",
+  "processingExceptionReason": "",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "queueName": "TestQueue1",
+  "processingExceptionType": "",
+  "queueItemReviewStatus": "None",
+  "transactionStatus": "Successful"
+}
+12/30/2026 16:31:08 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:31:08",
+  "fileName": "SetTransactionStatus",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "logF_TransactionID": "10",
+  "logF_TransactionNumber": "7",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:31:08 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:31:08",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:31:08 => [Information] No Transaction Data
+{
+  "message": "No Transaction Data",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:31:08",
+  "fileName": "GetTransactionData",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:31:08 => [Information] Process finished due to no more transaction data
+{
+  "message": "Process finished due to no more transaction data",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:31:08",
+  "fileName": "Main",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:31:08 => [Trace] Closing applications...
+{
+  "message": "Closing applications...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "16:31:08",
+  "fileName": "CloseAllApplications",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
+12/30/2026 16:31:08 => [Trace] Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/
+{
+  "message": "Audit: Using Web App. Browser: Chrome URL: https://wise.com/us/invoice-generator/",
+  "level": "Trace",
+  "logType": "Default",
+  "timeStamp": "16:31:08",
+  "fileName": "CloseAllApplications",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "browserType": 2,
+  "auditMessage": true,
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3",
+  "activityType": "Use Browser",
+  "targetUrl": "https://wise.com/us/invoice-generator/"
+}
+12/30/2026 16:31:09 => [Information] Project3_Performer execution ended in: 00:04:55
+{
+  "message": "Project3_Performer execution ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:31:09",
+  "fileName": "Main",
+  "totalExecutionTimeInSeconds": 295,
+  "totalExecutionTime": "00:04:55",
+  "jobId": "4473c1fc-805a-4453-954b-a9f4dde44253",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Performer",
+  "businessOperationId": "ec03c2acdc4543c4a86e07c7c5e44830-3fd736e7d0574ddd9525952c7519fbb3"
+}
