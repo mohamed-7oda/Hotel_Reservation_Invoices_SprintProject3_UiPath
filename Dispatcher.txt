@@ -1,0 +1,1206 @@
+12/30/2026 16:21:10 => [Trace] Execution started for project: Project3_Dispatacher
+12/30/2026 16:21:12 => [Information] Project3_Dispatacher execution started
+{
+  "message": "Project3_Dispatacher execution started",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:21:12",
+  "fileName": "Main",
+  "initiatedBy": "Studio",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:12 => [Information] The primary screen resolution is: 1920 x 1080
+{
+  "message": "The primary screen resolution is: 1920 x 1080",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:12",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:12 => [Trace] Initializing settings...
+{
+  "message": "Initializing settings...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "16:21:12",
+  "fileName": "InitAllSettings",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:12 => [Trace] Killing processes...
+{
+  "message": "Killing processes...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "16:21:12",
+  "fileName": "KillAllProcesses",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:12 => [Trace] Opening applications...
+{
+  "message": "Opening applications...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "16:21:12",
+  "fileName": "InitAllApplications",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:13 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:13",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:13 => [Information] Workbook path: C:\Users\mohamed mahmoud emam\OneDrive\Desktop\Sprint03_Project_Team6\dispatacher\Data\Input\TravellersRequests.xlsx
+{
+  "message": "Workbook path: C:\\Users\\mohamed mahmoud emam\\OneDrive\\Desktop\\Sprint03_Project_Team6\\dispatacher\\Data\\Input\\TravellersRequests.xlsx",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:13",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:14 => [Information] Processing Transaction Number: 1
+{
+  "message": "Processing Transaction Number: 1",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:14",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:14 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:14",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:14 => [Warning] Request 1 is invalid: Age must be between 18 and 65. / Check-out must be after check-in.
+{
+  "message": "Request 1 is invalid: Age must be between 18 and 65. / Check-out must be after check-in.",
+  "level": "Warning",
+  "logType": "User",
+  "timeStamp": "16:21:14",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:16 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:16",
+  "fileName": "SetTransactionStatus",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "logF_TransactionID": "1",
+  "logF_TransactionNumber": "1",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:21:16 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:16",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:16 => [Information] Processing Transaction Number: 2
+{
+  "message": "Processing Transaction Number: 2",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:16",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:16 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:16",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:16 => [Warning] Request 2 is invalid: Check-out is missing.
+{
+  "message": "Request 2 is invalid: Check-out is missing.",
+  "level": "Warning",
+  "logType": "User",
+  "timeStamp": "16:21:16",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:18 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:18",
+  "fileName": "SetTransactionStatus",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "logF_TransactionID": "2",
+  "logF_TransactionNumber": "2",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:21:18 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:18",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:18 => [Information] Processing Transaction Number: 3
+{
+  "message": "Processing Transaction Number: 3",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:18",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:18 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:18",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:18 => [Warning] Request 3 is invalid: First Name is missing.
+{
+  "message": "Request 3 is invalid: First Name is missing.",
+  "level": "Warning",
+  "logType": "User",
+  "timeStamp": "16:21:18",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "SetTransactionStatus",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "logF_TransactionID": "3",
+  "logF_TransactionNumber": "3",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:21:20 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Processing Transaction Number: 4
+{
+  "message": "Processing Transaction Number: 4",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Request 4 passed Dispatcher validation.
+{
+  "message": "Request 4 passed Dispatcher validation.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Request 4 added to queue TestQueue1.
+{
+  "message": "Request 4 added to queue TestQueue1.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "AddTravelRequestToQueue",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "SetTransactionStatus",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "logF_TransactionID": "4",
+  "logF_TransactionNumber": "4",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:21:20 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Processing Transaction Number: 5
+{
+  "message": "Processing Transaction Number: 5",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Request 5 passed Dispatcher validation.
+{
+  "message": "Request 5 passed Dispatcher validation.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Request 5 added to queue TestQueue1.
+{
+  "message": "Request 5 added to queue TestQueue1.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "AddTravelRequestToQueue",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "SetTransactionStatus",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "logF_TransactionID": "5",
+  "logF_TransactionNumber": "5",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:21:20 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Processing Transaction Number: 6
+{
+  "message": "Processing Transaction Number: 6",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Request 6 passed Dispatcher validation.
+{
+  "message": "Request 6 passed Dispatcher validation.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Request 6 added to queue TestQueue1.
+{
+  "message": "Request 6 added to queue TestQueue1.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "AddTravelRequestToQueue",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "SetTransactionStatus",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "logF_TransactionID": "6",
+  "logF_TransactionNumber": "6",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:21:20 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Processing Transaction Number: 7
+{
+  "message": "Processing Transaction Number: 7",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Request 7 passed Dispatcher validation.
+{
+  "message": "Request 7 passed Dispatcher validation.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Request 7 added to queue TestQueue1.
+{
+  "message": "Request 7 added to queue TestQueue1.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "AddTravelRequestToQueue",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "SetTransactionStatus",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "logF_TransactionID": "7",
+  "logF_TransactionNumber": "7",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:21:20 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Processing Transaction Number: 8
+{
+  "message": "Processing Transaction Number: 8",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:20 => [Information] Request 8 passed Dispatcher validation.
+{
+  "message": "Request 8 passed Dispatcher validation.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:20",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Request 8 added to queue TestQueue1.
+{
+  "message": "Request 8 added to queue TestQueue1.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "AddTravelRequestToQueue",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "SetTransactionStatus",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "logF_TransactionID": "8",
+  "logF_TransactionNumber": "8",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:21:21 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Processing Transaction Number: 9
+{
+  "message": "Processing Transaction Number: 9",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Request 9 passed Dispatcher validation.
+{
+  "message": "Request 9 passed Dispatcher validation.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Request 9 added to queue TestQueue1.
+{
+  "message": "Request 9 added to queue TestQueue1.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "AddTravelRequestToQueue",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "SetTransactionStatus",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "logF_TransactionID": "9",
+  "logF_TransactionNumber": "9",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:21:21 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Processing Transaction Number: 10
+{
+  "message": "Processing Transaction Number: 10",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Started Process
+{
+  "message": "Started Process",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Request 10 passed Dispatcher validation.
+{
+  "message": "Request 10 passed Dispatcher validation.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "Process",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Request 10 added to queue TestQueue1.
+{
+  "message": "Request 10 added to queue TestQueue1.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "AddTravelRequestToQueue",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Transaction Successful.
+{
+  "message": "Transaction Successful.",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "SetTransactionStatus",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "logF_TransactionID": "10",
+  "logF_TransactionNumber": "10",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb",
+  "logF_TransactionStatus": "Success",
+  "logF_TransactionField2": "",
+  "logF_TransactionField1": ""
+}
+12/30/2026 16:21:21 => [Information] Get the transaction item
+{
+  "message": "Get the transaction item",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "GetTransactionData",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Process finished due to no more transaction data
+{
+  "message": "Process finished due to no more transaction data",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Dispatcher summary | Added: 7 | Invalid: 3 | Already in queue: 0
+{
+  "message": "Dispatcher summary | Added: 7 | Invalid: 3 | Already in queue: 0",
+  "level": "Information",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "Main",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Trace] Closing applications...
+{
+  "message": "Closing applications...",
+  "level": "Trace",
+  "logType": "User",
+  "timeStamp": "16:21:21",
+  "fileName": "CloseAllApplications",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
+12/30/2026 16:21:21 => [Information] Project3_Dispatacher execution ended in: 00:00:08
+{
+  "message": "Project3_Dispatacher execution ended",
+  "level": "Information",
+  "logType": "Default",
+  "timeStamp": "16:21:21",
+  "fileName": "Main",
+  "totalExecutionTimeInSeconds": 8,
+  "totalExecutionTime": "00:00:08",
+  "jobId": "82d5f3d6-3cfc-4c8e-a9c9-65e94e8bef80",
+  "robotName": "mohamedmahmoudemam23@gmail.com-attended",
+  "machineId": 6501027,
+  "robotVersion": "27.0.208-cloud.26908",
+  "userKey": "f89d879a-88fd-47dc-94ae-a10b5f189088",
+  "processVersion": "1.0.0",
+  "organizationUnitId": 8476605,
+  "logF_BusinessProcessName": "Hotel Reservation Dispatcher",
+  "businessOperationId": "ac5236b49875493f873a9fb049c40ef3-a19123be1d76494387ae49d89c6807fb"
+}
