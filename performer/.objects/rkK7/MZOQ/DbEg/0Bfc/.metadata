@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Open Hotel Sort Options",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "0BfcE2MfdEOVTETTrF4jnA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/0BfcE2MfdEOVTETTrF4jnA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-28T09:33:50.8497388Z",
+  "Updated": "2026-12-28T09:33:50.8497388Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

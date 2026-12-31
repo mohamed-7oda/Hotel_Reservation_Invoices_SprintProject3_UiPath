@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="vdSNdm2YMEmaQsR5f8ngzQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGmSURBVFhHxZehT8NAFMbP4ZAoQkgmSOYIZoplhgQIhuBmCGAIExVLpjAkSLCAKgIPHlGH5w9AU1T/hJJvy5H2e/e662604meub+/9+l3b7IwxxsTf0WacRkn8E2VxGuX/zXMavWImZs+GNzSYyKYSUxt5sSkS41hskqxtgbxS4OKpn6/tmKWwdbgq+s8VAPghN1uE88e+6O0lcP1+Ipotwv3nmejtJQB6p+ulZkgFaxobuyuleqxxz1oCnMLgqiNqivC2jV72RI3FSwBwCpDiGsCyQIsfeAtwYy3W/UnXq87iLcAJaNtQJ37gJTC865WaYsjD16Wo45RAVfxgrgDeXx6uNa0bP6gUuP0YijtC9EjEUoy4bvxAFcBdckMX9gs3fjsS11zbxKgCPsOB3Q6OX3tIGafA8c22GOSiuMf89UMi3NeFU6Au2OvicMhwjcZSBAajTkngYNIVNRrBAnjQeGu0z7SLYAGOX/vjoREswJ/oOvGDIAG8giHxgyCB0PhBkEBo/CBIYBmYlo5lfyCBhBebAsfC9g6nmFk8ITd2SJ3dbGKH/wLlbGPqMLIfRgAAAABJRU5ErkJggg==" Selector="&lt;html app='chrome.exe' title='Free Invoice Generator | How to Create an Invoice Online - Wise' /&gt;" Title="Free Invoice Generator | How to Create an Invoice Online - Wise" Url="https://wise.com/us/invoice-generator/" Version="V1">
+      <imageRef attrName="InformativeScreenshot" originalValue="cbfcecefc1fa7c74d1789e42566ae4d5.jpg" xmlns="">0mblLss1viEGT0XzdzcLFTQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

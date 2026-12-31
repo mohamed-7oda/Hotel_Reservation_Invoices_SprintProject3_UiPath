@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="cuaQGrsByk62ePoLEcT0Qw" Reference="0uaeqZ_EVEKg0n7nIdA6ig/kUlq90RNW0m4SkvgzZpsIQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="wise.com/us/invoice-generator" DesignTimeRectangle="1158, 371, 50, 50" DesignTimeScaleFactor="1.25" ElementType="Button" FullSelectorArgument="[string.Format(&quot;&lt;webctrl tag='TABLE' /&gt;&lt;webctrl tag='BUTTON' aria-label='{0}' /&gt;&quot;, invoiceDayLabel)]" Guid="30cb754d-5757-4e0e-bf4c-dab3d7b8bca7" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Free Invoice Generator | How to Create an Invoice Online - Wise' /&gt;" SearchSteps="Selector, FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="dd12407b9461d23de658831d57f1d28c.png" xmlns="">09-TkOBkEJECp_KjGz_956g</imageRef>
+    </TargetAnchorable>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData Name="invoiceDayLabel" />
+    </scg:List>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

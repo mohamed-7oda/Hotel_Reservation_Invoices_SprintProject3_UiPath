@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="caq-w72tgUO491_lkg3rlg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/index.en-gb.html" DesignTimeRectangle="327, 610, 407, 25" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='searchbox-horizontal-destination-input' tag='INPUT' placeholder='Where are you going?' /&gt;" Guid="adbc5564-8580-441a-9285-860618b9f9cb" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="39be21ec32202359ae1b5b1f0040f345.png" xmlns="">0qrNo7bt1eUy4EQFXyEHCLA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

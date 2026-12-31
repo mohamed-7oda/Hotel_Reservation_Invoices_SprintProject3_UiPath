@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Verify English",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "HffyKlYO9Ea5e5YfC7egHA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/HffyKlYO9Ea5e5YfC7egHA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/aJ2Y6WmCs0ij2AyZtuKOsg",
+  "Created": "2026-12-27T20:51:28.3260665Z",
+  "Updated": "2026-12-27T20:51:28.3260665Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

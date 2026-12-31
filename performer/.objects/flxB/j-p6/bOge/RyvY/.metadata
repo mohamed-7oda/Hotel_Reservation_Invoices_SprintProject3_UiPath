@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Unit cost",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "RyvYRafiJ0e5aA7PiUid5Q",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/RyvYRafiJ0e5aA7PiUid5Q",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T16:55:15.1401052Z",
+  "Updated": "2026-12-29T16:55:15.1401052Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

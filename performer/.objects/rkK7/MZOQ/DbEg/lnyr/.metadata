@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Select Requested Calendar Day",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "lnyre9PBBkmoa-4wQB3zFQ",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/lnyre9PBBkmoa-4wQB3zFQ",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-27T23:18:59.3949259Z",
+  "Updated": "2026-12-27T23:18:59.3949259Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

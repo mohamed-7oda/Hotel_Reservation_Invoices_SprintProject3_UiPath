@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Attach to Wise Invoice Generator",
+  "Type": "Screen",
+  "Id": "bOgeALEH30yf-SwpJYgsgg",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/j-p6P3_HsUyQKcJYVPaD1A",
+  "Created": "2026-12-29T15:24:32.4143256Z",
+  "Updated": "2026-12-29T15:24:32.4143256Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

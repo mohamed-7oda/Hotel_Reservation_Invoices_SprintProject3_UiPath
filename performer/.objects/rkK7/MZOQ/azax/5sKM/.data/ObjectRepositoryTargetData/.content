@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XDRMb_ae1EGSJlZd1SrUkg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/hotel/tr/hacibayramhotel.en-gb.html" DesignTimeRectangle="300, 600, 696, 25" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;webctrl parentid='wrap-hotelpage-top' tag='DIV' css-selector='#wrap-hotelpage-top div.b99b6ef58f.d82ad95755' /&gt;" Guid="5581e7d2-3527-4efd-9058-ea3a5b4f7440" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*updated prices*' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="886c79bfb12255204cd6e9e6d33fe003.png" xmlns="">0WwLa1D5cjU-b664fKILAVA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

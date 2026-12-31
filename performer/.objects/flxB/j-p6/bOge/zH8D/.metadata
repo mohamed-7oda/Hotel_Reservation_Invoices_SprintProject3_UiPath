@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Read Due Calendar Month",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "zH8D0GPcK02CGdOdMznxMQ",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/zH8D0GPcK02CGdOdMznxMQ",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T17:08:14.1902464Z",
+  "Updated": "2026-12-29T17:08:14.1902464Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

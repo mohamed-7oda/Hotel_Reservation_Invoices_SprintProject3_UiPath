@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Verify Booking.com Currency Is EGP",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "JXaORILUbkquZcrKyB_ItA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/JXaORILUbkquZcrKyB_ItA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/aJ2Y6WmCs0ij2AyZtuKOsg",
+  "Created": "2026-12-27T20:45:23.2965196Z",
+  "Updated": "2026-12-27T20:45:23.2965196Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="y6m6vnaYFkOz-2YTMKhGJQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/hotel/tr/ramada-wyndham-istanbul-pera-taksim.en-gb.html" DesignTimeRectangle="352, 342, 71, 23" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Overview' parentid='overview-tab-trigger' tag='SPAN' /&gt;" Guid="e0acefde-d3a6-47c5-89f3-f442e71ed326" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Ramada By Wyndham Istanbul Pera, Istanbul (updated prices 2027)' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="8536e09fce7dee539dc60ac7ed0fdcc3.png" xmlns="">0lvmMfHflkU-pCCzmUgqhCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

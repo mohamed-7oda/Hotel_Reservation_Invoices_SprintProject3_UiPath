@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Verify Destination Field Is Ready",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "-0gGDqN8oUufWWghbd-QdA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/-0gGDqN8oUufWWghbd-QdA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-27T21:09:45.7125279Z",
+  "Updated": "2026-12-27T21:09:45.7125279Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

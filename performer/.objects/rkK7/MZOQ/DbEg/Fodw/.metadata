@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Increase Rooms",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "FodwCNcGSk2UD3mEf3EwoA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/FodwCNcGSk2UD3mEf3EwoA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-28T00:48:19.1255931Z",
+  "Updated": "2026-12-28T00:48:19.1255931Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

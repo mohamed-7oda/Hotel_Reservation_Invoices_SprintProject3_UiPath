@@ -1,0 +1,14 @@
+﻿{
+  "Name": "March 2027",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "7Y6NyTxieEmkBQxMbFWuPQ",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/7Y6NyTxieEmkBQxMbFWuPQ",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-27T22:52:27.5167836Z",
+  "Updated": "2026-12-27T22:52:27.5167836Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

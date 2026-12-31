@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click Previous Calendar Month",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "9M_FhC2JDEi3XjVk89nj2A",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/9M_FhC2JDEi3XjVk89nj2A",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-27T23:08:10.2772906Z",
+  "Updated": "2026-12-27T23:08:10.2772906Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

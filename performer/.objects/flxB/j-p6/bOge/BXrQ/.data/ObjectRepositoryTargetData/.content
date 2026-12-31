@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QMIDIrqfwUez1EUeNZ0vSw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="wise.com/us/invoice-generator" DesignTimeRectangle="352, 546, 592, 60" DesignTimeScaleFactor="1.25" ElementType="Button" FullSelectorArgument="&lt;webctrl aria-role='combobox' tag='BUTTON' type='button' /&gt;" Guid="64ef99e4-f6c5-4def-9e25-5586ba2639de" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Free Invoice Generator | How to Create an Invoice Online - Wise' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="352, 508, 592, 28" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Currency' class='control-label' tag='LABEL' /&gt;" Guid="f456f9f4-99f5-40e8-bcf5-503054aba8d1" ImageBase64="" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c34473de5a03a8440c87abce4f881de5.png" xmlns="">0y8wBdpfIRES1Hs9xTIAWKg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

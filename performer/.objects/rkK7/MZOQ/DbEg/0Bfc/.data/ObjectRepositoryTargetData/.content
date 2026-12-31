@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jPeVvgAuaUa1kUtFllO9GA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/searchresults.en-gb.html" DesignTimeRectangle="287, 621, 74, 30" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;webctrl id='sorters-left-panel-heading' tag='SPAN' aaname='Sort by:' innertext='Sort by:' visibleinnertext='Sort by:' /&gt;" Guid="2e78b5cc-0b07-49b5-bbac-315207f12add" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com: Hotels in Cairo. Book your hotel now!' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="064fe5a919aceb5a40e7a5af606d62b4.png" xmlns="">0Q_b9w7dpb0mX5lXfy6NwZw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

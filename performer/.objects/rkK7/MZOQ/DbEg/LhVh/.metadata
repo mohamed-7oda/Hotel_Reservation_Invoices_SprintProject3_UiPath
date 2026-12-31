@@ -1,0 +1,14 @@
+﻿{
+  "Name": " Sort by Lowest Price",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "LhVhYpJd8ESkpHo70n75bg",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/LhVhYpJd8ESkpHo70n75bg",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-28T10:11:21.5996685Z",
+  "Updated": "2026-12-28T10:11:21.5996685Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Verify Hotel Results Page Loaded",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ioFjaUmYzkGLCh-E4RkL_Q",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/ioFjaUmYzkGLCh-E4RkL_Q",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-28T09:30:52.2370982Z",
+  "Updated": "2026-12-28T09:30:52.2370982Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

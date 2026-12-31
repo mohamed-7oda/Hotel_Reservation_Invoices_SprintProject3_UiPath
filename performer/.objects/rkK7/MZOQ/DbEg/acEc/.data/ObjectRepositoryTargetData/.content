@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jzUSZJCnHkmF-OCQ-CZp-Q" Reference="0uaeqZ_EVEKg0n7nIdA6ig/acEcEmllg0Kc06-P-Wckqg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/index.en-gb.html" DesignTimeRectangle="789, 402, 351, 60" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;webctrl id='bui-calendar-month-*' parentid='calendar-searchboxdatepicker' tag='H3' idx='1' /&gt;" Guid="71de50cf-66a0-4608-9f36-be00cdd0a842" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="34b51d682a7ffece72791a06ff3a9ca9.png" xmlns="">06Ebqgn7Khk6O736sP5A-mw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

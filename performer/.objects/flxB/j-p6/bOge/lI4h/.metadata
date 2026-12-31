@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Purchase order",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "lI4htmvcW0WABBBCzpZEvQ",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/lI4htmvcW0WABBBCzpZEvQ",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T15:30:39.0607913Z",
+  "Updated": "2026-12-29T15:30:39.0607913Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

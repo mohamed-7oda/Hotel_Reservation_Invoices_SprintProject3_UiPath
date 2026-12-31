@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Open Wise Invoice Generator",
+  "Type": "Screen",
+  "Id": "Vxc2Yopa3U6VMln2qr5LEw",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/Vxc2Yopa3U6VMln2qr5LEw",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/j-p6P3_HsUyQKcJYVPaD1A",
+  "Created": "2026-12-29T15:11:08.2271005Z",
+  "Updated": "2026-12-29T15:11:08.2271005Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

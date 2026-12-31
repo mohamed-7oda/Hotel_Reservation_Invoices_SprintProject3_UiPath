@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Open Occupancy Picker",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "cYTonAooNUCvc6wkpyxh3g",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/cYTonAooNUCvc6wkpyxh3g",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-28T00:28:04.1235143Z",
+  "Updated": "2026-12-28T00:28:04.1235143Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

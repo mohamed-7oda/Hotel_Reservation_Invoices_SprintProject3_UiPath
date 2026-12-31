@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Attach to Booking.com",
+  "Type": "App",
+  "Id": "rkK7kFFQwk6o_avBLvDOzg",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/rkK7kFFQwk6o_avBLvDOzg",
+  "Created": "2026-12-27T21:05:12.5584038Z",
+  "Updated": "2026-12-27T21:05:12.5584038Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

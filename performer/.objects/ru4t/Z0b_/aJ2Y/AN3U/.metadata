@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Egyptian PoundEGP",
+  "Type": "Element",
+  "Id": "AN3UD-488US7qcE8bUjuzQ",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/AN3UD-488US7qcE8bUjuzQ",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/aJ2Y6WmCs0ij2AyZtuKOsg",
+  "Created": "2026-12-27T20:42:38.2716855Z",
+  "Updated": "2026-12-27T20:42:38.2716855Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

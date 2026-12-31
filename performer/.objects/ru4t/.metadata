@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Booking.com  Official site  The best hotels, flights, car rentals & accommodat",
+  "Type": "App",
+  "Id": "ru4tOBLpmE-stzn4yFGmnQ",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/ru4tOBLpmE-stzn4yFGmnQ",
+  "Created": "2026-12-27T20:14:58.0544007Z",
+  "Updated": "2026-12-27T20:14:58.0544007Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

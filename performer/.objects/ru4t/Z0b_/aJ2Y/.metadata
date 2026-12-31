@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Booking.com  Official site  The best h",
+  "Type": "Screen",
+  "Id": "aJ2Y6WmCs0ij2AyZtuKOsg",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/aJ2Y6WmCs0ij2AyZtuKOsg",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/Z0b_gIMR7UOwMOgFhfbYog",
+  "Created": "2026-12-27T20:14:58.4717764Z",
+  "Updated": "2026-12-27T20:14:58.4717764Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

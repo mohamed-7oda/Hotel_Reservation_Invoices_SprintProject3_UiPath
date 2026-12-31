@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="gmOsdaQa_0aGhFDCDANSZQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAACJSURBVDhPY2BgYGAQCZn5n8G0gSQM1kOuZlRDsEiQhJE5E5af+L/n1F04BvEJuhCZ8+fPX6wYQxMhA9D5IJdgaCTGAJA3QHyHjAWYGvEZgI4xNJFqAMkugPFBfgfxyQ4DmAGgsADxQVEqPe0KGOM1AB3DXADTTJIByM4n6AKyMIYACZiizATLzgCArym7xJYpewAAAABJRU5ErkJggg==" Selector="&lt;html app='chrome.exe' title='Booking.com: Hotels in Cairo. Book your hotel now!' /&gt;" Title="Booking.com: Hotels in Cairo. Book your hotel now!" Url="https://www.booking.com/searchresults.en-gb.html?label=mkt123sc-f1322f59-1dbd-43eb-ba6d-7d1f808ba0db&amp;aid=304142&amp;ss=Cairo%2C+Cairo+Governorate%2C+Egypt&amp;ssne=Cairo&amp;ssne_untouched=Cairo&amp;efdco=1&amp;lang=en-gb&amp;sb=1&amp;src_elem=sb&amp;dest_id=-290692&amp;dest_type=city&amp;ac_position=0&amp;ac_click_type=b&amp;ac_langcode=en&amp;ac_suggestion_list_length=5&amp;search_selected=true&amp;search_pageview_id=3dde864c30342f0979b41b8d3c9f11fb&amp;checkin=2027-01-04&amp;checkout=2027-01-10&amp;group_adults=3&amp;no_rooms=2&amp;group_children=0&amp;order=popularity" Version="V1">
+      <imageRef attrName="InformativeScreenshot" originalValue="cd66e89b00c9f9189626580baf56ba59.jpg" xmlns="">0SCSA4DE8PE2u87KF6VpQXg</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

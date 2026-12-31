@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Select Due Day",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "cBh9NAFj5E-lCsOGiiFJGw",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/cBh9NAFj5E-lCsOGiiFJGw",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T17:19:23.0307905Z",
+  "Updated": "2026-12-29T17:19:23.0307905Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

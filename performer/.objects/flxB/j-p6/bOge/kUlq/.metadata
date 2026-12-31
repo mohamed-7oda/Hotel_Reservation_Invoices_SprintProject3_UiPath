@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Select Invoice Day",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "kUlq90RNW0m4SkvgzZpsIQ",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/kUlq90RNW0m4SkvgzZpsIQ",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T16:04:29.3550203Z",
+  "Updated": "2026-12-29T16:04:29.3550203Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

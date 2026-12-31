@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Attach to Booking.com Results",
+  "Type": "Screen",
+  "Id": "GBKYGVnaRUyTukDp4JPbiA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/GBKYGVnaRUyTukDp4JPbiA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/MZOQLahG4k-Yb1oA-KpFBQ",
+  "Created": "2026-12-28T10:29:08.7918673Z",
+  "Updated": "2026-12-28T10:29:08.7918673Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

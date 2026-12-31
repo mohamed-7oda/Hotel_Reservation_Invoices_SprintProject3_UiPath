@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Extract First Page Hotel Results",
+  "Type": "Element",
+  "Id": "IxGJIpMXvEqHf7bABb73QA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/IxGJIpMXvEqHf7bABb73QA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/fUmdjmfNlEOHEkJVy05hdQ",
+  "Created": "2026-12-28T10:52:37.0559562Z",
+  "Updated": "2026-12-28T10:52:37.0559562Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Read Hotel Address",
+  "Type": "Element",
+  "Id": "5sKM8ORtik2l6cfG4UMDWg",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/5sKM8ORtik2l6cfG4UMDWg",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/azaxp-PQ60eD9pMxjILO0g",
+  "Created": "2026-12-28T22:50:56.6262947Z",
+  "Updated": "2026-12-28T22:50:56.6262947Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

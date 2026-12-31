@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Attach to Wise Invoice Generator for Cleanup",
+  "Type": "Screen",
+  "Id": "VcJazBq2BUesoATS0D95VA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/VcJazBq2BUesoATS0D95VA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/j-p6P3_HsUyQKcJYVPaD1A",
+  "Created": "2026-12-29T15:17:05.913743Z",
+  "Updated": "2026-12-29T15:17:05.913743Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

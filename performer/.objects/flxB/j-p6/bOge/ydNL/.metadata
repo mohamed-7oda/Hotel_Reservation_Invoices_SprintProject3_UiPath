@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Read Invoice Calendar Month",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ydNL9Vp-5kq0IA2e5wzEDA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/ydNL9Vp-5kq0IA2e5wzEDA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T15:47:27.7000562Z",
+  "Updated": "2026-12-29T15:47:27.7000562Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

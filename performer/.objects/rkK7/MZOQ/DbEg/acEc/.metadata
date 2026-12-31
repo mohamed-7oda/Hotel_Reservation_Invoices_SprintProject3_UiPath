@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Read Left Calendar Month",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "acEcEmllg0Kc06-P-Wckqg",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/acEcEmllg0Kc06-P-Wckqg",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-27T22:51:32.1838625Z",
+  "Updated": "2026-12-27T22:51:32.1838625Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

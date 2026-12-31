@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Check-in date",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "fV3AYu6qx0CfopWUFGwgvQ",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/fV3AYu6qx0CfopWUFGwgvQ",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/DbEgbiwiaUu2xDCbH6QLFw",
+  "Created": "2026-12-27T22:00:56.1387352Z",
+  "Updated": "2026-12-27T22:00:56.1387352Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

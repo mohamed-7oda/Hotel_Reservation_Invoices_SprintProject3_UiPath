@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click Previous Invoice Month",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "u2lkaRj6AkG8MCz0NMI6MA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/u2lkaRj6AkG8MCz0NMI6MA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T15:55:15.4702446Z",
+  "Updated": "2026-12-29T15:55:15.4702446Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

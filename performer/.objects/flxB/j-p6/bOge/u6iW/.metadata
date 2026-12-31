@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Open Invoice Date Calendar.",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "u6iWhL21A06BBTbXDCi6qg",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/u6iWhL21A06BBTbXDCi6qg",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T15:44:55.0195231Z",
+  "Updated": "2026-12-29T15:44:55.0195231Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

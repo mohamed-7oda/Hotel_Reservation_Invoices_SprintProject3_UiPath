@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="IONXGU3I_EKk5GuR9qub3w" Reference="0uaeqZ_EVEKg0n7nIdA6ig/RyvYRafiJ0e5aA7PiUid5Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="wise.com/us/invoice-generator" DesignTimeRectangle="850, 694, 159, 60" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl id='rate-item-*' tag='INPUT' /&gt;" Guid="8b6be658-04d8-40b6-9c71-a9fef0f0af08" ImageBase64="" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Free Invoice Generator | How to Create an Invoice Online - Wise' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="1">
+          <Target DesignTimeRectangle="850, 662, 74, 27" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Unit cost' class='control-label' tag='LABEL' type='' check:innerText='Unit cost' /&gt;" Guid="e4a19e02-1b94-4a21-adb2-c4ad9cf8089f" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f02c1023c6ad61901188debcb8481f9e.png" xmlns="">06dWzrDXIn0GFhH-4VWJFEA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

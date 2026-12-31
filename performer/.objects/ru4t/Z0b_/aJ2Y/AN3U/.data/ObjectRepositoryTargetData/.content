@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gKVhxZiDZUOwziejm7-iGw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/index.en-gb.html" DesignTimeRectangle="389, 588, 213, 49" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;webctrl aaname='Egyptian Pound' class='Picker_selection-text' parentid='header_currency_picker' tag='SPAN' innertext='Egyptian PoundEGP' /&gt;" Guid="046cabee-550e-4c5d-8d5c-c899c8c3d714" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0b062107a680f54436dda0664b19e079.png" xmlns="">0oEc_Y6Dba0qSPoPAjpinKw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

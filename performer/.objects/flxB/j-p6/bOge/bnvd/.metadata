@@ -1,0 +1,14 @@
+﻿{
+  "Name": "US dollar",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "bnvdMgHmB069LlpN61-U9w",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/bnvdMgHmB069LlpN61-U9w",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T15:35:19.3435206Z",
+  "Updated": "2026-12-29T15:35:19.3435206Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

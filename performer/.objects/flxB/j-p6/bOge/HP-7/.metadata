@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Search for Egyptian Pound",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "HP-7WbXAhEOhhz_VxZMThA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/HP-7WbXAhEOhhz_VxZMThA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T18:27:14.5550993Z",
+  "Updated": "2026-12-29T18:27:14.5550993Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

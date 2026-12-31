@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="z4l-iFtoEkikVT6Pgo8Tjw" Reference="0uaeqZ_EVEKg0n7nIdA6ig/YRfHurUp_kuLOabvYFeUiw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="DgrK-rkENkeuxiBH2kf8qw" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAACJSURBVDhPY2BgYGAQCZn5n8G0gSQM1kOuZlRDsEiQhJE5E5af+L/n1F04BvEJuhCZ8+fPX6wYQxMhA9D5IJdgaCTGAJA3QHyHjAWYGvEZgI4xNJFqAMkugPFBfgfxyQ4DmAGgsADxQVEqPe0KGOM1AB3DXADTTJIByM4n6AKyMIYACZiizATLzgCArym7xJYpewAAAABJRU5ErkJggg==" Reference="0uaeqZ_EVEKg0n7nIdA6ig/YRfHurUp_kuLOabvYFeUiw" Selector="&lt;html app='chrome.exe' title='Booking.com: Hotels in *' /&gt;" Title="Booking.com: Hotels in Istanbul. Book your hotel now!" Url="https://www.booking.com/searchresults.en-gb.html" Version="V1">
+      <imageRef attrName="InformativeScreenshot" originalValue="ceaf1e5d8d6a18891495bb2e312be1cc.jpg" xmlns="">01PHMazKaXk-Wx2kTezs9hA</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

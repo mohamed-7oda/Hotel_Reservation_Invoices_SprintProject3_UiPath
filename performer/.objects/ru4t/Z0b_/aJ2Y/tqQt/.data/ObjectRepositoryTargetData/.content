@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rvZMsTk9Jkmr1J5asW8E6Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="booking.com/index.en-gb.html" DesignTimeRectangle="1040, 147, 36, 30" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='__SHELL_COMPONENTS_HEADER' tag='SPAN' class='ca2ca5203b' isleaf='1' idx='1' /&gt;" Guid="6856926b-8cf4-4c7a-8af6-7a00a76e265f" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Booking.com | Official site | The best hotels, flights, car rentals &amp;amp; accommodations' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1116, 147, 30, 30" ElementType="Icon" FullSelectorArgument="&lt;webctrl tag='IMG' class='f6c12c77eb c0e44985a8 c09abd8a52 ca3dad4476' isleaf='1' /&gt;" Guid="b56d526b-d771-4fcb-ab9d-4f4ae46a022a" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c205fc36428129eb3543e79838a64822.png" xmlns="">0BPFNvD4VC02ErlPhZPMM2w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

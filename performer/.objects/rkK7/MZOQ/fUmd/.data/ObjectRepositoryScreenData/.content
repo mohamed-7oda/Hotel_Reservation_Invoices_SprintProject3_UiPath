@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="JXyTpaLjuUib9VKXXFEQRA" Reference="0uaeqZ_EVEKg0n7nIdA6ig/fUmdjmfNlEOHEkJVy05hdQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="A16Cea8AcEGS5w030PuUnA" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAACJSURBVDhPY2BgYGAQCZn5n8G0gSQM1kOuZlRDsEiQhJE5E5af+L/n1F04BvEJuhCZ8+fPX6wYQxMhA9D5IJdgaCTGAJA3QHyHjAWYGvEZgI4xNJFqAMkugPFBfgfxyQ4DmAGgsADxQVEqPe0KGOM1AB3DXADTTJIByM4n6AKyMIYACZiizATLzgCArym7xJYpewAAAABJRU5ErkJggg==" Reference="0uaeqZ_EVEKg0n7nIdA6ig/fUmdjmfNlEOHEkJVy05hdQ" Selector="&lt;html app='chrome.exe' title='Booking.com*' /&gt;" Title="Booking.com: Hotels in Cairo. Book your hotel now!" Url="https://www.booking.com/searchresults.en-gb.html" Version="V1">
+      <imageRef attrName="InformativeScreenshot" originalValue="cd66e89b00c9f9189626580baf56ba59.jpg" xmlns="">0YOsqqeTwA0WGJ8kCZYYxTA</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

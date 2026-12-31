@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3CXRJffbOUaHebQGyJxe2Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="wise.com/us/invoice-generator" DesignTimeRectangle="422, 720, 462, 30" DesignTimeScaleFactor="1.25" FullSelectorArgument="&lt;webctrl class='np-select-input-option-content-text-line-1' tag='DIV' innertext='Egyptian pound' visibleinnertext='Egyptian pound' /&gt;" Guid="4497145c-3b04-47a3-b3e5-c6b26df49cfe" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Free Invoice Generator | How to Create an Invoice Online - Wise' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="085ea6c26d5a598630b2d8ab9a7afbdf.png" xmlns="">0HDRA5keU5kqzKXjvEnK-uA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

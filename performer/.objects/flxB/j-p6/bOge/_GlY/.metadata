@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Go to Next Due Month",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "_GlYMCitzEOFaNacWNL3iA",
+  "Reference": "0uaeqZ_EVEKg0n7nIdA6ig/_GlYMCitzEOFaNacWNL3iA",
+  "ParentRef": "0uaeqZ_EVEKg0n7nIdA6ig/bOgeALEH30yf-SwpJYgsgg",
+  "Created": "2026-12-29T17:13:22.6880413Z",
+  "Updated": "2026-12-29T17:13:22.6880413Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
